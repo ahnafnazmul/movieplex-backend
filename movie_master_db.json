@@ -68420,5 +68420,63 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_296244",
+        "type": "series",
+        "title": "Frisco King",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=wAFHBHXUzWE",
+        "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+        "rating": 0.0,
+        "release_date": "2026-12-18",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Crime",
+            "Drama",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Samuel L. Jackson",
+                "image": "https://image.tmdb.org/t/p/w185/AiAYAqwpM5xmiFrAIeQvUXDCVvo.jpg"
+            },
+            {
+                "name": "Asa Germann",
+                "image": "https://image.tmdb.org/t/p/w185/ggtAKelkVGw5jAhcuZDN5QA2ntI.jpg"
+            },
+            {
+                "name": "Kai Caster",
+                "image": "https://image.tmdb.org/t/p/w185/nxsuGKOCMt76OetH6J0txStYGjY.jpg"
+            },
+            {
+                "name": "Lilah Pate",
+                "image": "https://image.tmdb.org/t/p/w185/3b7iVk86SRKrOL0FETBUVf6AKIl.jpg"
+            },
+            {
+                "name": "Savanna Gann",
+                "image": "https://image.tmdb.org/t/p/w185/blu3hhK2fV0XOjcm4Lq7d7LsG0Z.jpg"
+            }
+        ],
+        "details": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/00dcf27c8af8e7bf947e991b83d00f16-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/00dcf27c8af8e7bf947e991b83d00f16-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
