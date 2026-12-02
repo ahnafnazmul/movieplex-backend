@@ -66934,6 +66934,12 @@
                 "player_url": "https://bcdn.hakunaymatata.com/reelshort/09fd44aa2dfa8d7dead61d6afd41a731.mp4?sign=52ea8a82958a90115f6c0c8f89eba462&t=1795031700",
                 "source_site": "themoviebox",
                 "source_domain": "bcdn.hakunaymatata.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://bcdn.hakunaymatata.com/reelshort/09fd44aa2dfa8d7dead61d6afd41a731.mp4?sign=c0fb7ca6eb0db5e31d5ea356fa57fcc1&t=1796172191",
+                "source_site": "themoviebox",
+                "source_domain": "bcdn.hakunaymatata.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -68993,6 +68999,62 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/09/fa5708f88c2c53ea9b17524449c5fcc5-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_261315",
+        "type": "series",
+        "title": "Blossom in Darkness",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=918AujX7_RU",
+        "poster": "https://image.tmdb.org/t/p/w500/yIud4feVA01sazmOSVRZLwNoeBu.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
+        "rating": 9.2,
+        "release_date": "2026-11-15",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Li Hongyi",
+                "image": "https://image.tmdb.org/t/p/w185/wVz4aIGMONhqjzADzKfBcCMPpFy.jpg"
+            },
+            {
+                "name": "Sun Zhenni",
+                "image": "https://image.tmdb.org/t/p/w185/7yKfZ23VwwbDbzBQOfsjaJB3YuA.jpg"
+            },
+            {
+                "name": "Zhang Kangle",
+                "image": "https://image.tmdb.org/t/p/w185/uU9xZH9CEuHt4ZK6CS3VlSbI1Vz.jpg"
+            },
+            {
+                "name": "Zhao Zhaoyi",
+                "image": "https://image.tmdb.org/t/p/w185/vt1I3W8fAwCV88tdscfXwkvvMLT.jpg"
+            },
+            {
+                "name": "Ma Wenyuan",
+                "image": "https://image.tmdb.org/t/p/w185/cmFVOwdtSLShAYX9N9CKCUjI3SE.jpg"
+            }
+        ],
+        "details": "Qi Fengyin, a feared demon lord blamed for all evil, encounters Ya Mao, a girl whose flesh is coveted for its extraordinary powers. Forced into a bond, the two clash yet gradually become each other's salvation. Together, they unravel six bizarre mysteries involving deadly curses, demons, resurrection, and forbidden love. As they expose a hidden conspiracy, they clear their names, free the world from its shackles, and give lovers a chance to stay together.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/15/a5cedef6e5c946caf3c7af8490b1d980-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/15/a5cedef6e5c946caf3c7af8490b1d980-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
