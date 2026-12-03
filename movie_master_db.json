@@ -69060,5 +69060,150 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1300968",
+        "type": "movie",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
+        "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "rating": 7.7,
+        "release_date": "2026-11-18",
+        "runtime": "159 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Science Fiction",
+            "Action",
+            "Adventure"
+        ],
+        "cast": [
+            {
+                "name": "Joseph Zada",
+                "image": "https://image.tmdb.org/t/p/w185/9im3Kn4J41tK2j90E3YhKbjd8qg.jpg"
+            },
+            {
+                "name": "Jesse Plemons",
+                "image": "https://image.tmdb.org/t/p/w185/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+            },
+            {
+                "name": "Mckenna Grace",
+                "image": "https://image.tmdb.org/t/p/w185/sK0CVa56IIpFhCDrcXSTqPWxNbx.jpg"
+            },
+            {
+                "name": "Ralph Fiennes",
+                "image": "https://image.tmdb.org/t/p/w185/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+            },
+            {
+                "name": "Glenn Close",
+                "image": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
+            }
+        ],
+        "details": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/04/f98bda876a6b8f8cdb907ea23643a10d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/04/f98bda876a6b8f8cdb907ea23643a10d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/21/670d36ddd4afbf29f5e6abc7416d1835-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/21/139be49452205f5476ac597abd245fd0-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/21/411a48a369d00062a0ba174e40ca55ef-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/21/4016696d21c6b0eac2d4f8dc50934f02-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/21/f0703eb44e8414fef209c954fa72bf90-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1458249",
+        "type": "movie",
+        "title": "Unbearable Christmas",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=W9T5eteQStw",
+        "poster": "https://image.tmdb.org/t/p/w500/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/l5F9srTwYesGHzhPdBZDrktWYk1.jpg",
+        "rating": 7.1,
+        "release_date": "2026-11-18",
+        "runtime": "95 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Comedy",
+            "Family"
+        ],
+        "cast": [
+            {
+                "name": "Julia Stiles",
+                "image": "https://image.tmdb.org/t/p/w185/okcblz7pqeapHorLvxtxd3iNNic.jpg"
+            },
+            {
+                "name": "Alex Moffat",
+                "image": "https://image.tmdb.org/t/p/w185/1BnloTmJWCTocPoKPd586MdUmZo.jpg"
+            },
+            {
+                "name": "Caroline Rhea",
+                "image": "https://image.tmdb.org/t/p/w185/mlZbWfwoGkoGlbDhOscfo9f0jT4.jpg"
+            },
+            {
+                "name": "Kennedy Moyer",
+                "image": "https://image.tmdb.org/t/p/w185/3Dfe4ejFSDJzsrvgV1iIKcYNq2w.jpg"
+            },
+            {
+                "name": "Ben Lewis Doherty",
+                "image": "https://image.tmdb.org/t/p/w185/iJ1naDEDTQr56GVu3ImvFMjPz6W.jpg"
+            }
+        ],
+        "details": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/8b37429e7d50f975a3f7e4e4c040502a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/8b37429e7d50f975a3f7e4e4c040502a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
