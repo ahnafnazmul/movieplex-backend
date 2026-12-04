@@ -69430,5 +69430,211 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1324229",
+        "type": "movie",
+        "title": "The Last Bachelor",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "",
+        "poster": "",
+        "backdrop": "",
+        "rating": 0.0,
+        "release_date": "2026",
+        "runtime": "N/A min",
+        "categories": [
+            "Movies",
+            "English",
+            "Comedy",
+            "Romance"
+        ],
+        "cast": [
+            {
+                "name": "Seann William Scott",
+                "image": "https://image.tmdb.org/t/p/w185/AftiUFP4rYcl3SG3xllxyiLiuXS.jpg"
+            }
+        ],
+        "details": "Eternal bachelor Tommy Kriffman realizes all his friends have settled down and gotten married, and goes from never wanting to get married to becoming obsessed with finding a wife and having a family ASAP.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/30/dc02b9680726edce5419fd3e6c494250-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/30/dc02b9680726edce5419fd3e6c494250-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=EAVlsHEj238_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=EAVlsHEj238_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1379537",
+        "type": "movie",
+        "title": "The Gallerist",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
+        "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+        "rating": 6.2,
+        "release_date": "2026-12-04",
+        "runtime": "94 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Comedy",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Natalie Portman",
+                "image": "https://image.tmdb.org/t/p/w185/edPU5HxncLWa1YkgRPNkSd68ONG.jpg"
+            },
+            {
+                "name": "Jenna Ortega",
+                "image": "https://image.tmdb.org/t/p/w185/yiL1tWLHwYrJznkjT2NKmR2YLMs.jpg"
+            },
+            {
+                "name": "Sterling K. Brown",
+                "image": "https://image.tmdb.org/t/p/w185/uq4kBHad6mOA4iXpX8f16PQJBEA.jpg"
+            },
+            {
+                "name": "Daniel Brühl",
+                "image": "https://image.tmdb.org/t/p/w185/3YlmTfiy5qZXkrdKGjaM1uMjGKP.jpg"
+            },
+            {
+                "name": "Charli xcx",
+                "image": "https://image.tmdb.org/t/p/w185/xnYIKjdP2anSMmDlFbJN3zZQMkC.jpg"
+            }
+        ],
+        "details": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+        "players": [
+            {
+                "server_name": "Rtally Stream",
+                "player_url": "https://embedorigin.cc/e/f8nc4mt8qxke",
+                "source_site": "rtally",
+                "source_domain": "embedorigin.cc"
+            }
+        ],
+        "_source_site": "rtally"
+    },
+    {
+        "id": "movie_1078446",
+        "type": "movie",
+        "title": "Violent Night 2",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
+        "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+        "rating": 6.6,
+        "release_date": "2026-12-02",
+        "runtime": "110 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Action",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "David Harbour",
+                "image": "https://image.tmdb.org/t/p/w185/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+            },
+            {
+                "name": "Kristen Bell",
+                "image": "https://image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
+            },
+            {
+                "name": "Daniela Melchior",
+                "image": "https://image.tmdb.org/t/p/w185/wsKvisvBIGEgFvdxNHu9vRo6NKF.jpg"
+            },
+            {
+                "name": "Jared Harris",
+                "image": "https://image.tmdb.org/t/p/w185/r9nIq0jPz1oBm4WwtlZhqlsX8p0.jpg"
+            },
+            {
+                "name": "Joe Pantoliano",
+                "image": "https://image.tmdb.org/t/p/w185/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg"
+            }
+        ],
+        "details": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+        "players": [
+            {
+                "server_name": "Rtally Stream",
+                "player_url": "https://embedorigin.cc/e/6nue52ya9dbg",
+                "source_site": "rtally",
+                "source_domain": "embedorigin.cc"
+            }
+        ],
+        "_source_site": "rtally"
+    },
+    {
+        "id": "movie_177",
+        "type": "movie",
+        "title": "The Fisher King",
+        "release_year": 1991,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=zyKILTuhFFg",
+        "poster": "https://image.tmdb.org/t/p/w500/hwIYw22HmAUMobV4zsX69MgfVUz.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/3NyCi98Y2lqLawrV41kNCcyo6Ab.jpg",
+        "rating": 7.3,
+        "release_date": "1991-09-20",
+        "runtime": "138 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Comedy",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Robin Williams",
+                "image": "https://image.tmdb.org/t/p/w185/lu0gIoH4Bi2CiuMc6WHF9ZIK4PS.jpg"
+            },
+            {
+                "name": "Jeff Bridges",
+                "image": "https://image.tmdb.org/t/p/w185/xms1RAY6q7Lzp7wNeRCB0kzhucn.jpg"
+            },
+            {
+                "name": "Amanda Plummer",
+                "image": "https://image.tmdb.org/t/p/w185/wEwyajjePFVVn2wFdH1NH7z9Qn5.jpg"
+            },
+            {
+                "name": "Mercedes Ruehl",
+                "image": "https://image.tmdb.org/t/p/w185/8GUgm1Xcsb6LJgNugQEQCOpx5Su.jpg"
+            },
+            {
+                "name": "Michael Jeter",
+                "image": "https://image.tmdb.org/t/p/w185/pNBf8X56wCOHH7cArsMYJuke4fO.jpg"
+            }
+        ],
+        "details": "Two troubled men face their terrible destinies and events of their past as they join together on a mission to find the Holy Grail and thus to save themselves.",
+        "players": [
+            {
+                "server_name": "Rtally Stream",
+                "player_url": "https://embedorigin.cc/e/u4arlm4c2ryy",
+                "source_site": "rtally",
+                "source_domain": "embedorigin.cc"
+            }
+        ],
+        "_source_site": "rtally"
     }
 ]
