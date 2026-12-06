@@ -69952,5 +69952,187 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_10083",
+        "type": "movie",
+        "title": "No Way Out",
+        "release_year": 1987,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=-NaBMu3pooM",
+        "poster": "https://image.tmdb.org/t/p/w500/93CzsBvRhg035yvQosRtSsTL19v.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/9F6zZuETJWUtkcSEnOc0JLqBHAK.jpg",
+        "rating": 6.9,
+        "release_date": "1987-08-14",
+        "runtime": "114 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Thriller",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Kevin Costner",
+                "image": "https://image.tmdb.org/t/p/w185/bykmxJHLfbFM3NT05RZXhx8YTzF.jpg"
+            },
+            {
+                "name": "Gene Hackman",
+                "image": "https://image.tmdb.org/t/p/w185/zDlv9vXjnRsvwNI0bARG0uOt5CJ.jpg"
+            },
+            {
+                "name": "Sean Young",
+                "image": "https://image.tmdb.org/t/p/w185/yfJADYt6xYPpg1g7Z7TTW0bcL2s.jpg"
+            },
+            {
+                "name": "Will Patton",
+                "image": "https://image.tmdb.org/t/p/w185/1V4DbU1mfEim4oaA5bvJywDAKwB.jpg"
+            },
+            {
+                "name": "Howard Duff",
+                "image": "https://image.tmdb.org/t/p/w185/7LFu95tQM8IRLbSIcsgvfOBwnf2.jpg"
+            }
+        ],
+        "details": "Navy Lt. Tom Farrell meets a young woman, Susan Atwell, and they share a passionate fling. Farrell then finds out that his superior, Defense Secretary David Brice, is also romantically involved with Atwell. When the young woman turns up dead, Farrell is put in charge of the murder investigation. He begins to uncover shocking clues about the case, but when details of his encounter with Susan surface, he becomes a suspect as well.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/24/d42112edf86308e37a6ba351f46cdf4e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/24/d42112edf86308e37a6ba351f46cdf4e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=IxWjMw6ClJQ_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=IxWjMw6ClJQ_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1828828",
+        "type": "movie",
+        "title": "On the Last Day of Christmas",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=1megA5azWIg",
+        "poster": "https://image.tmdb.org/t/p/w500/1IfozMOp09BtUVLhEQ5wpaU6iig.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/kUZnShj8I8wJW3KA6fBqBKNo8fO.jpg",
+        "rating": 3.3,
+        "release_date": "2026-11-27",
+        "runtime": "108 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Horror",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Tanyell Waivers",
+                "image": "https://image.tmdb.org/t/p/w185/wODjctZVH4jHA4MDnyPbaYqdfVQ.jpg"
+            },
+            {
+                "name": "Ellis Hobbs IV",
+                "image": "https://image.tmdb.org/t/p/w185/kLJfvOncA6w4TITCAp4TGaSpBNe.jpg"
+            },
+            {
+                "name": "David Jensen",
+                "image": "https://image.tmdb.org/t/p/w185/eMKoRn7Xz7Z7JEfBLkZA5pV2k5t.jpg"
+            },
+            {
+                "name": "Brandon Gilpin",
+                "image": "https://image.tmdb.org/t/p/w185/sjy3jDemEOzHOey67YEw0ffRNIY.jpg"
+            },
+            {
+                "name": "Royce Johnson",
+                "image": "https://image.tmdb.org/t/p/w185/4okawO40v1qfTMJCUm9adg150MQ.jpg"
+            }
+        ],
+        "details": "Christmas Eve becomes a night of terror when demonic beings invade an apartment building and begin hunting everyone inside. Trapped with her teenage son Curtis, Sadie must battle alongside a group of survivors as their home is transformed into a nightmare. But as the night grows bloodier, they discover these creatures haven’t come by chance. They’re searching for something in particular and they’ll slaughter everyone in the building to find it.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/d7d5f0eafec3e89bf98eb18e30ff6ed0-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/d7d5f0eafec3e89bf98eb18e30ff6ed0-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_258989",
+        "type": "series",
+        "title": "The Greatest",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=RnRf-r-RdA4",
+        "poster": "https://image.tmdb.org/t/p/w500/hu4jco5AOs8NSIctuc9KsRyuSg8.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
+        "rating": 5.6,
+        "release_date": "2026-11-04",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Jaalen Best",
+                "image": "https://image.tmdb.org/t/p/w185/qD1RCdmW9kxACsmnW84JJuVMgnb.jpg"
+            },
+            {
+                "name": "Omari Hardwick",
+                "image": "https://image.tmdb.org/t/p/w185/2kROckfySgXMBa2nsCIDoR9R6gg.jpg"
+            },
+            {
+                "name": "Dana Gourrier",
+                "image": "https://image.tmdb.org/t/p/w185/fY2EicFwLXSnZUTg9dyeUBQGBFt.jpg"
+            },
+            {
+                "name": "Amin Joseph",
+                "image": "https://image.tmdb.org/t/p/w185/vuBRD15JMcmED5yaBduoydqDbMV.jpg"
+            },
+            {
+                "name": "Kai Parham",
+                "image": "https://image.tmdb.org/t/p/w185/xkQmzVAJhBLmRueNjVggqcznYQY.jpg"
+            }
+        ],
+        "details": "Fresh off gold at the 1960 Olympics, young boxer Muhammad Ali (then known as Cassius Clay) sets his sights on the Heavyweight Championship. Contending with newfound fame, self-doubt, family conflict and a politically charged America, the once-in-a-generation prodigy discovers his greatest opponent won't be in the ring, but in a society that isn't ready for him to become his own man.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/28/3d643d90b08b8de6dbe30be72e7dfe80-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/28/3d643d90b08b8de6dbe30be72e7dfe80-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
