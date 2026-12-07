@@ -70134,5 +70134,53 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_318349",
+        "type": "series",
+        "title": "Taming the Husband",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/tKiA7awp9iF9gGCedaMq6uHKehT.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
+        "rating": 8.0,
+        "release_date": "2026-11-18",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Dai Luwa",
+                "image": "https://image.tmdb.org/t/p/w185/4yJZSb5RAUprTdS2dW5TdiVAWp4.jpg"
+            },
+            {
+                "name": "Lai Weiming",
+                "image": "https://image.tmdb.org/t/p/w185/weljwudYxtttNLKLybvoXEWR9aU.jpg"
+            },
+            {
+                "name": "He Luoluo",
+                "image": "https://image.tmdb.org/t/p/w185/1SLgk7MtG1trpJf1cDoSuUWjHSz.jpg"
+            }
+        ],
+        "details": "Amid the turmoil of canal transport and court politics, butcher’s daughter Jin Baozhu is forced into marriage with Xie Yan, the disgraced and disabled heir of a powerful shipping family. What begins as a relationship built on conflict gradually turns into an alliance, as the two navigate mounting dangers and personal struggles.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/c35d8b0aff067dd38106be6d41f34403-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/c35d8b0aff067dd38106be6d41f34403-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
