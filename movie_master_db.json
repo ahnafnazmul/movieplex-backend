@@ -70513,5 +70513,63 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1547905",
+        "type": "movie",
+        "title": "The Night Driver",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=pmlpw7ZCg10",
+        "poster": "https://image.tmdb.org/t/p/w500/d0H0ItSIMgv9OXvvseDstol38PR.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/cKlniV5CSZ5K25PSbyL6RStYGzH.jpg",
+        "rating": 7.6,
+        "release_date": "2026-10-06",
+        "runtime": "83 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Action",
+            "Thriller",
+            "Horror"
+        ],
+        "cast": [
+            {
+                "name": "Josh Lucas",
+                "image": "https://image.tmdb.org/t/p/w185/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg"
+            },
+            {
+                "name": "Alyssa Milano",
+                "image": "https://image.tmdb.org/t/p/w185/q5RAaX57dLvlpigAhbX3lCb2dkZ.jpg"
+            },
+            {
+                "name": "David Arquette",
+                "image": "https://image.tmdb.org/t/p/w185/74wJjoywG7zCrNMWbRxwoyOj7Ub.jpg"
+            },
+            {
+                "name": "Charlotte Kirk",
+                "image": "https://image.tmdb.org/t/p/w185/tAsWBIetFUWNYw3Z1fHQlCdWvNI.jpg"
+            },
+            {
+                "name": "Danielle Vasinova",
+                "image": "https://image.tmdb.org/t/p/w185/yoOYrqno8GKinev4FtSNYnarcec.jpg"
+            }
+        ],
+        "details": "Hurdis Matheson, a traveling pharmaceutical salesman, is desperate to return home to his wife Cheryl and family after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/01/3935064ca59aade2ab27bd47ce89e244-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/01/3935064ca59aade2ab27bd47ce89e244-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
