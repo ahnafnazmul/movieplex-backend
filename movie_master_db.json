@@ -67096,6 +67096,12 @@
                 "player_url": "https://bcdn.hakunaymatata.com/reelshort/09fd44aa2dfa8d7dead61d6afd41a731.mp4?sign=c0fb7ca6eb0db5e31d5ea356fa57fcc1&t=1796172191",
                 "source_site": "themoviebox",
                 "source_domain": "bcdn.hakunaymatata.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://bcdn.hakunaymatata.com/reelshort/09fd44aa2dfa8d7dead61d6afd41a731.mp4?sign=4b2a7c06f325dbb8579c5ebbe14d4c64&t=1796784118",
+                "source_site": "themoviebox",
+                "source_domain": "bcdn.hakunaymatata.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -70566,6 +70572,144 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/01/3935064ca59aade2ab27bd47ce89e244-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1856501",
+        "type": "movie",
+        "title": "Khemjira Forever",
+        "release_year": 2026,
+        "original_language": "th",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/cDF56KirwB5nwFUQ78JIkjT0nxd.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8HM7vpeRoHMoB0tpS7JA3S3VdHM.jpg",
+        "rating": 0.0,
+        "release_date": "2026-10-31",
+        "runtime": "N/A min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Horror",
+            "Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "Napatsakorn Pingmuang",
+                "image": "https://image.tmdb.org/t/p/w185/n2hnTAKwB9A9Qu73FLbgFvlPTxY.jpg"
+            },
+            {
+                "name": "Harit Buayoi",
+                "image": "https://image.tmdb.org/t/p/w185/5pYAiZYiW0a9MvNdXnrkTH9m0b.jpg"
+            },
+            {
+                "name": "Matimun Sreeboonrueang",
+                "image": "https://image.tmdb.org/t/p/w185/lKdPg3eusDvpJX3u4bcSvCHeB27.jpg"
+            },
+            {
+                "name": "Wannakorn Reungrat",
+                "image": "https://image.tmdb.org/t/p/w185/jmUusCVfaXHn8jMK41GCisu90GC.jpg"
+            },
+            {
+                "name": "Chatchapon Pranotphong",
+                "image": "https://image.tmdb.org/t/p/w185/thFrnGh9feXeL814mqssSAUKy3n.jpg"
+            }
+        ],
+        "details": "",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/02/0341d6aeddd0726dd942b5046c52c76e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/02/0341d6aeddd0726dd942b5046c52c76e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_284825",
+        "type": "series",
+        "title": "Mr. Fanboy",
+        "release_year": 2026,
+        "original_language": "th",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/7WsSSjK2wWNpw3LHYY2ZXZ0icfX.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dTdzr47uUNTxGOFOs2ZBWB55RtN.jpg",
+        "rating": 9.1,
+        "release_date": "2026-08-29",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Thanaphum Sestasittikul",
+                "image": "https://image.tmdb.org/t/p/w185/vi4t5fz533GElonFRHJdIpx6BYt.jpg"
+            },
+            {
+                "name": "Worapong Walor",
+                "image": "https://image.tmdb.org/t/p/w185/3pe0anHwdQaYO2jGfNEp6Wg4llP.jpg"
+            },
+            {
+                "name": "Supamongkon Wongwisut",
+                "image": "https://image.tmdb.org/t/p/w185/x0uKaWuSGko1MY86zXp0kea38wb.jpg"
+            },
+            {
+                "name": "Tinnapat Tusnytraitep",
+                "image": "https://image.tmdb.org/t/p/w185/vQKzhNqbAXEdxiYaWsweOe5O7Xx.jpg"
+            },
+            {
+                "name": "Chirachart Buspavanich",
+                "image": "https://image.tmdb.org/t/p/w185/xuf395PR0ThM9SmMZh4ufRF72Y8.jpg"
+            }
+        ],
+        "details": "Cast in a BL drama with his idol, devoted fanboy Wan finds his heart pulled in a shocking new direction by the idol's protective partner, Third.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/c88578af5f3e672eee450a30cdae17d9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/35e35b653e0c3a673ddc6664e156fce9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/d0bd7edf6b87bc05a9b28d861c6b705e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/4deca5de1536df17f22b429d5164ec98-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/a9eb86284dc28a723c749f551444c69a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/a8db2249971bcfabf01b6e9fcbd50551-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
