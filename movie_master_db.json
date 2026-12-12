@@ -71054,5 +71054,313 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1796104",
+        "type": "movie",
+        "title": "Omega",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=ulQODeZSZoI",
+        "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
+        "rating": 5.7,
+        "release_date": "2026-10-29",
+        "runtime": "85 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Adventure",
+            "Action"
+        ],
+        "cast": [
+            {
+                "name": "Franzi Schissler",
+                "image": "https://image.tmdb.org/t/p/w185/7H7XkPh0Epj5bdKE4AU1t2OKH3c.jpg"
+            },
+            {
+                "name": "Shereen Walker",
+                "image": "https://image.tmdb.org/t/p/w185/d1Mp8qAkNW9jZEdqMm8VVURH4xt.jpg"
+            },
+            {
+                "name": "Justin Price",
+                "image": "https://image.tmdb.org/t/p/w185/s91eT9WHNKqETZ7CbYQTJi3kLlu.jpg"
+            },
+            {
+                "name": "Carolina Hilderbrand",
+                "image": ""
+            },
+            {
+                "name": "Jan Bjornsdottir",
+                "image": ""
+            }
+        ],
+        "details": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/02/06dd3f3e8a6d5cf1a8771a36b8dd47b8-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/02/06dd3f3e8a6d5cf1a8771a36b8dd47b8-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1429520",
+        "type": "movie",
+        "title": "Sidelined 2: Intercepted",
+        "release_year": 2025,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=CMjCOp6bRwg",
+        "poster": "https://image.tmdb.org/t/p/w500/sEIP1pTVXa8BJaYSuVeVG3wFN10.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/tYT4DdVw1utDPE4QIsBHxlKHai8.jpg",
+        "rating": 7.1,
+        "release_date": "2025-11-27",
+        "runtime": "100 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Noah Beck",
+                "image": "https://image.tmdb.org/t/p/w185/wK25dSWcrJ3Qw3indiEXGau3WVX.jpg"
+            },
+            {
+                "name": "Siena Agudong",
+                "image": "https://image.tmdb.org/t/p/w185/nCVWiVrIVqw0LnpyhYsckOMQJHS.jpg"
+            },
+            {
+                "name": "Charlie Gillespie",
+                "image": "https://image.tmdb.org/t/p/w185/wFNpaCIveZ5DXCCJhproXWdKlEi.jpg"
+            },
+            {
+                "name": "Drew Ray Tanner",
+                "image": "https://image.tmdb.org/t/p/w185/hEDc4uUmrx0pE93bwYoUWE6jvSB.jpg"
+            },
+            {
+                "name": "James Van Der Beek",
+                "image": "https://image.tmdb.org/t/p/w185/romoF6aNi4v9UcUqRSElfeDvBuJ.jpg"
+            }
+        ],
+        "details": "Freshman star quarterback Drayton struggles with the weight of expectations after a devastating setback, while dancer Dallas begins to question the future she thought she wanted. As their high school relationship begins to unravel under the pressures of distance and self-discovery, they’ll learn that the bravest versions of themselves emerge when they let life redirect them.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/11/29/9a3ad22f20a1fb26a7089d3c3c178936-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/11/29/9a3ad22f20a1fb26a7089d3c3c178936-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/b9bcdfd0d60e6c1ea50ac25ef0b2e327-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/eb4a40f60eae155e0cc07fbda19fa8ac-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/4f9a22d1b071199298715caf298908f1-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/14de2e9d50f8428d3e7f2afaaac10e38-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/2912806883783d123c06df92609e15db-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/4b9a2bdeaa01bd98a998f33e31abd5c3-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/3234255c2ee68248c9977078aeaeec77-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/df0db72dc604dbbdf46463954fa3bc7d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_858035",
+        "type": "movie",
+        "title": "Klara and the Sun",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=wixzainceAE",
+        "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+        "rating": 6.0,
+        "release_date": "2026-10-21",
+        "runtime": "116 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Science Fiction",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Jenna Ortega",
+                "image": "https://image.tmdb.org/t/p/w185/lftmmrZSSHfWpPxBUEc20On8GH0.jpg"
+            },
+            {
+                "name": "Amy Adams",
+                "image": "https://image.tmdb.org/t/p/w185/gn0K6c6d1L6qQrRc86iL8uyIqiF.jpg"
+            },
+            {
+                "name": "Mia Tharia",
+                "image": "https://image.tmdb.org/t/p/w185/oHb6lb5swU8U4JPEGfbUY5vkW5y.jpg"
+            },
+            {
+                "name": "Aran Murphy",
+                "image": "https://image.tmdb.org/t/p/w185/gXwVwAY791aYZXkdSjLaRwYY37l.jpg"
+            },
+            {
+                "name": "Steve Buscemi",
+                "image": "https://image.tmdb.org/t/p/w185/n0pZumkrcZrAPMoPq684RhYnjPV.jpg"
+            }
+        ],
+        "details": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/22/f80a643b0f94b6939dcd40cb7a50022b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/22/f80a643b0f94b6939dcd40cb7a50022b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/10/4cbfb131219171a2bc0a8d15a5089328-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/10/6a2925f2992b86f38518fbe300561a32-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/10/3d306f4a1a3752d60f99eade5b973813-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_5994",
+        "type": "movie",
+        "title": "The Family Man",
+        "release_year": 2000,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=Hzw-p2PfBeU",
+        "poster": "https://image.tmdb.org/t/p/w500/9wToOVsKuf0XeKhlauzCa3D8Gui.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/gnosJeDIDQXy9uDewXphEpDWNYT.jpg",
+        "rating": 6.8,
+        "release_date": "2000-12-12",
+        "runtime": "125 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Comedy",
+            "Drama",
+            "Romance",
+            "Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "Nicolas Cage",
+                "image": "https://image.tmdb.org/t/p/w185/y1RtezurZYveYkVNRht7CwEgSYY.jpg"
+            },
+            {
+                "name": "Téa Leoni",
+                "image": "https://image.tmdb.org/t/p/w185/vWijsKTlNs9bgKdUVgsr2w4msGo.jpg"
+            },
+            {
+                "name": "Don Cheadle",
+                "image": "https://image.tmdb.org/t/p/w185/umhTmcVF26qZKEpSfG1ZNpcbs9D.jpg"
+            },
+            {
+                "name": "Jeremy Piven",
+                "image": "https://image.tmdb.org/t/p/w185/pBD1jcAZiDrHWcFpJtBtqLRD4gR.jpg"
+            },
+            {
+                "name": "Saul Rubinek",
+                "image": "https://image.tmdb.org/t/p/w185/vW4ERsjupcc9u1ipDR7w6h6sphe.jpg"
+            }
+        ],
+        "details": "Jack's lavish, fast-paced lifestyle changes one Christmas night when he stumbles into a grocery store holdup and disarms the gunman. The next morning he wakes up in bed lying next to Kate, his college sweetheart he left in order to pursue his career, and to the horrifying discovery that his former life no longer exists. As he stumbles through this alternate suburban universe, Jack finds himself at a crossroad where he must choose between his high-power career and the woman he loves.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/03/cbef1605095ab2302fa250dc9a5cfb6f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/03/cbef1605095ab2302fa250dc9a5cfb6f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=yDLxtZBEh_Y_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=yDLxtZBEh_Y_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
