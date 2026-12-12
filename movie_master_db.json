@@ -70913,5 +70913,146 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_279041",
+        "type": "series",
+        "title": "Speed and Love",
+        "release_year": 2025,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=IuyK7HKyHiE",
+        "poster": "https://image.tmdb.org/t/p/w500/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg",
+        "rating": 8.4,
+        "release_date": "2025-12-12",
+        "runtime": "40 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Action & Adventure"
+        ],
+        "cast": [
+            {
+                "name": "Yu Shuxin",
+                "image": "https://image.tmdb.org/t/p/w185/xQ2Bur9AEy0IX3qHMvLbr7tmTyD.jpg"
+            },
+            {
+                "name": "He Yu",
+                "image": "https://image.tmdb.org/t/p/w185/xgXKg2EgqrCGKghJ1QEkJ1dCSEf.jpg"
+            }
+        ],
+        "details": "After her parents' divorce, Jiang Mu reunites with her adopted brother Jin Chao, now a hardened young man living a dangerous life in Thailand. Despite their growing distance, Jiang Mu's unwavering love helps bridge the gap between them, leading to a journey of healing and redemption as they fight to rebuild their bond and face their struggles together.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/12/12/01793a81bdb856c5f4f93e5942afb525-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/12/12/01793a81bdb856c5f4f93e5942afb525-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_300146",
+        "type": "series",
+        "title": "Where the Mask Ends",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=Q5vhvNyFph4",
+        "poster": "https://image.tmdb.org/t/p/w500/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
+        "rating": 7.1,
+        "release_date": "2026-10-16",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Tian Xiwei",
+                "image": "https://image.tmdb.org/t/p/w185/8k0wgguw0sYfZjG6hw7ntQnYrOn.jpg"
+            },
+            {
+                "name": "Yan An",
+                "image": "https://image.tmdb.org/t/p/w185/3reZJbOH8VT2A0xzRSJNp8sM6rv.jpg"
+            }
+        ],
+        "details": "An ambitious street urchin seizes the chance to impersonate a noblewoman, and becomes the bride of a wounded war hero who seems sure to die.  But when her comatose husband awakens, she must navigate deadly schemes, win his heart through cunning, and uncover her royal heritage to triumph over rivals and rise from gutter to glory.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/92f79808c65a937a873eb27855469dfb-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1594516",
+        "type": "movie",
+        "title": "Holiday Ever After: A Disney World Wish Come True",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=WZmH1-hTKM4",
+        "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+        "rating": 7.4,
+        "release_date": "2026-11-28",
+        "runtime": "85 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Comedy",
+            "TV Movie"
+        ],
+        "cast": [
+            {
+                "name": "Lacey Chabert",
+                "image": "https://image.tmdb.org/t/p/w185/1q9Xe7QVi5oayhPMEiRPgd6FFKG.jpg"
+            },
+            {
+                "name": "Travis Van Winkle",
+                "image": "https://image.tmdb.org/t/p/w185/o4WW1KYWKF2oVxUc22fYeDr6ZhZ.jpg"
+            },
+            {
+                "name": "Christy Carlson Romano",
+                "image": "https://image.tmdb.org/t/p/w185/sU7lBGl6imfU0PaxL0GKIbjU5e2.jpg"
+            },
+            {
+                "name": "Richard Kind",
+                "image": "https://image.tmdb.org/t/p/w185/yWmuVQeQUzb5OSMVDoWkR0IylCK.jpg"
+            },
+            {
+                "name": "Bryce Durfee",
+                "image": "https://image.tmdb.org/t/p/w185/786xB9Kk3YtusOD3W66hVAXmdo7.jpg"
+            }
+        ],
+        "details": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/29/97f2448f8a702ead60031d36dd695fbb-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/29/97f2448f8a702ead60031d36dd695fbb-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
