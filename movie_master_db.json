@@ -57787,7 +57787,8 @@
             "Movies",
             "English",
             "Action",
-            "Comedy"
+            "Comedy",
+            "Thriller"
         ],
         "cast": [
             {
@@ -57822,6 +57823,60 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/04/14/f3015e3fe75d414af777faeaa3eaa232-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/d24084b9a9f7c875bf17ba04a8afc911-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/ac3139a982f587f9520654d4d2ad9551-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/4c719d9a10bcb2a7ac4956037700e31c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/3819257d5a3bf406343eb81d769a93b8-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/ebb38fa1a047d5bfbdebc191e759ed16-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/374a9b999206d886b642de0779839903-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/3103276069b125f19044b90424b1d5d4-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/2ddad4c2a4f5994c23c9e4efeac66cde-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/1e42d1cdd9001a806974e352ca7b4fcb-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
@@ -71359,6 +71414,295 @@
                 "player_url": "https://www.youtube.com/watch?v=yDLxtZBEh_Y_CMS_480p.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1643729",
+        "type": "movie",
+        "title": "Ishqa'n De Lekhe",
+        "release_year": 2026,
+        "original_language": "pa",
+        "video_trailer": "https://www.youtube.com/watch?v=Etto7UB3Q5Q",
+        "poster": "https://image.tmdb.org/t/p/w500/eky8n1Xu5oMDe4iu4pKFCdStHkt.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2kpHOOYgn65P5kdc1vLNJ92nb4.jpg",
+        "rating": 10.0,
+        "release_date": "2026-03-06",
+        "runtime": "143 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Drama",
+            "Romance",
+            "Music"
+        ],
+        "cast": [
+            {
+                "name": "Gurnam Bhullar",
+                "image": "https://image.tmdb.org/t/p/w185/slxhaH3dWoRue6HYTX4atEu0APy.jpg"
+            },
+            {
+                "name": "Isha Malviya",
+                "image": "https://image.tmdb.org/t/p/w185/qWIAhyXvXuS9rWsphKZAdj5y3Nv.jpg"
+            },
+            {
+                "name": "Rana Ranbir",
+                "image": "https://image.tmdb.org/t/p/w185/nrU97rU67R5U7Vmh114JczX1Klt.jpg"
+            },
+            {
+                "name": "Mintu Kapa",
+                "image": "https://image.tmdb.org/t/p/w185/tOwgE34MTeBEXkaoWhFJBxGQRL8.jpg"
+            },
+            {
+                "name": "Balwinder Bullet",
+                "image": ""
+            }
+        ],
+        "details": "Starring the sensational Gurnam Bhullar alongside the stunning Isha Malviya, this Punjabi cinema is crafted for every soul that has ever loved deeply. Directed by the talented Manvir Brar, Ishqa'n De Lekhe is set to redefine Punjabi romance on the big screen.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/02/12/2cea55c30de9f224847bb92bbd72ec03-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/02/12/2cea55c30de9f224847bb92bbd72ec03-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_796446",
+        "type": "movie",
+        "title": "Thong Girl 3: Revenge of the Dark Widow",
+        "release_year": 2007,
+        "original_language": "en",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/lQ0IYODOSTotK9YRmNuc88Q9Bia.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/aW2ADHvRQkArz3cpBDloqej1RFe.jpg",
+        "rating": 1.0,
+        "release_date": "2007-07-07",
+        "runtime": "73 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Comedy",
+            "Action"
+        ],
+        "cast": [
+            {
+                "name": "Leah Adcock",
+                "image": ""
+            },
+            {
+                "name": "Lauren Benjamin",
+                "image": ""
+            },
+            {
+                "name": "Tony Domenico",
+                "image": ""
+            },
+            {
+                "name": "Jim O'Rear",
+                "image": ""
+            },
+            {
+                "name": "Ted Alderman",
+                "image": "https://image.tmdb.org/t/p/w185/axqeterD2MNxlINOFgJ9DpugS9E.jpg"
+            }
+        ],
+        "details": "Thong Girl returns in yet another high-flying adventure, but this time it's a double-trouble for our superhoeros and the stakes are high. Thong Girl and her trusty sidekick Boxer Brief Boy take on the combined forces of the evil Chaz Chernobyl and The Dark Widow.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/11/f4011a1abeb2d0289319eaa07966c768-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/11/f4011a1abeb2d0289319eaa07966c768-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=EGSDuw_kEj4_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1458300",
+        "type": "movie",
+        "title": "The Mosquito Bowl",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=F6YDzPfjH4I",
+        "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+        "rating": 7.4,
+        "release_date": "2026-10-29",
+        "runtime": "129 min",
+        "categories": [
+            "Movies",
+            "English",
+            "War",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Nicholas Galitzine",
+                "image": "https://image.tmdb.org/t/p/w185/hG4rH7eBMs117746bBOd8fUa4PA.jpg"
+            },
+            {
+                "name": "Bill Skarsgård",
+                "image": "https://image.tmdb.org/t/p/w185/xBXLx1m0uzhXIbY3wN8lmPGeUHl.jpg"
+            },
+            {
+                "name": "Ray Nicholson",
+                "image": "https://image.tmdb.org/t/p/w185/f0MRbGIyTEJLJgHedJS8pRFhGn4.jpg"
+            },
+            {
+                "name": "Tom Francis",
+                "image": "https://image.tmdb.org/t/p/w185/u2xOsPIwCUwyxuzeH5UMxLRJb0h.jpg"
+            },
+            {
+                "name": "Brent Comer",
+                "image": "https://image.tmdb.org/t/p/w185/keeByyry5lVOSxQWVByloTmTxvy.jpg"
+            }
+        ],
+        "details": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/12/f65c04820c6735270505e5057c581dcc-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/12/f65c04820c6735270505e5057c581dcc-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/d621456815b79b4df53c1994d855443a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/26a44d8e80b5dc9caf546ad50b3cb961-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/5d4f20bc96d4764db7b72b11a42af89a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/800e30e5f49f6bb6c775eb785dc9f310-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/b7818522a69606bc534239f9aa7cface-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/765dc339e34b522f3fa791141386831f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/feb1eb4ba036f1a50588bdcc1ec1fa4b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/0fff025d541b073683400be306a13480-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/26/b3c5aa350ed1809ba22f9f07825daec9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_325519",
+        "type": "series",
+        "title": "Shinji: Double Shuffle",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/8y0nC8IibkJNaPFELjEqxh3MbiK.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/pQGPl43cg2C4TayXhDahimhtdot.jpg",
+        "rating": 9.0,
+        "release_date": "2026-11-25",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "An Chun-peng",
+                "image": "https://image.tmdb.org/t/p/w185/pGJw0agyapgyd35NqaKZ1W59gm4.jpg"
+            },
+            {
+                "name": "Lin Chia-wei",
+                "image": "https://image.tmdb.org/t/p/w185/4lFNUPAf9j9ydbtf6FKVl3dA95k.jpg"
+            },
+            {
+                "name": "Lewis Chang",
+                "image": "https://image.tmdb.org/t/p/w185/1GyenbOFwGohklUjNInBbnHPEEG.jpg"
+            },
+            {
+                "name": "Yu Qing-kai",
+                "image": "https://image.tmdb.org/t/p/w185/4oOKfsJTlM8TBqgC9ZcoA5NLble.jpg"
+            },
+            {
+                "name": "Chu De-Kang",
+                "image": "https://image.tmdb.org/t/p/w185/vhZFIcldbcDDgciI27H5JBB353p.jpg"
+            }
+        ],
+        "details": "Reborn with memories of a forbidden love, a man pursues his former lover again, only to find him cold, distant, and changed.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/5901060a4c207432ffc388db5dbd7e2a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/5901060a4c207432ffc388db5dbd7e2a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "themoviebox"
