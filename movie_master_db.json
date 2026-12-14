@@ -37880,6 +37880,18 @@
                 "player_url": "https://turbovidhls.com/t/6a69ef3843455",
                 "source_site": "rtally",
                 "source_domain": "turbovidhls.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/26/485bbf9cf29cf427023c43d42606a9f9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/26/485bbf9cf29cf427023c43d42606a9f9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "rtally"
@@ -71703,6 +71715,233 @@
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/27/5901060a4c207432ffc388db5dbd7e2a-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_287230",
+        "type": "series",
+        "title": "The Cage",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=kQcWv6d-Q-k",
+        "poster": "https://image.tmdb.org/t/p/w500/hAcICUwR1wuP4PzGaVWlMVhD50l.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/biL1DowUN0htUUnldrsFz828A7M.jpg",
+        "rating": 7.2,
+        "release_date": "2026-04-26",
+        "runtime": "57 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Crime"
+        ],
+        "cast": [
+            {
+                "name": "Sheridan Smith",
+                "image": "https://image.tmdb.org/t/p/w185/6vHbF7cO4vWr8Tm8wxfZDHpO32e.jpg"
+            },
+            {
+                "name": "Michael Socha",
+                "image": "https://image.tmdb.org/t/p/w185/8E3ZEQbBuRNyXK0irHmJXMHiyxI.jpg"
+            },
+            {
+                "name": "Geraldine James",
+                "image": "https://image.tmdb.org/t/p/w185/szGMl8MRuOPKb45xH36uH85xNhd.jpg"
+            },
+            {
+                "name": "Barry Sloane",
+                "image": "https://image.tmdb.org/t/p/w185/u3MTyGPwfzNOWSEwA51kKzF2Q22.jpg"
+            },
+            {
+                "name": "Sophie Mensah",
+                "image": "https://image.tmdb.org/t/p/w185/hCW3MnPh4wvsTVCbvspczEuPzMn.jpg"
+            }
+        ],
+        "details": "When Leanne and Matty discover they are both robbing from the safe at the inner-city casino they work in, their lives are set on a collision course; with each other, the local gangster they're stealing from, and the police.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2024/10/24/82498c61743ed4800888b0daa5a9b786-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2024/10/24/82498c61743ed4800888b0daa5a9b786-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_341603",
+        "type": "series",
+        "title": "Stars and Vows: Anele & Buzza",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=AniFpDonG7c",
+        "poster": "https://image.tmdb.org/t/p/w500/lcCadlmIDtTdYbYfM2UlkCXhxEO.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/xaSO3ejty5l7NO2NSbIieOKWs5c.jpg",
+        "rating": 0.0,
+        "release_date": "2026-11-13",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Reality"
+        ],
+        "cast": [
+            {
+                "name": "Anele Mdoda",
+                "image": ""
+            },
+            {
+                "name": "Príncipe Bonelela “Buzza James” Mgudlwa",
+                "image": ""
+            },
+            {
+                "name": "Cindy Poluta",
+                "image": ""
+            }
+        ],
+        "details": "Follow media darling Anele Mdoda and her royal fiance Buzza James from pre-wedding celebrations and tense family moments to their long-awaited \"I do.\"",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/13/238e10981867e0a3fcbdc6c785ee769c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/13/238e10981867e0a3fcbdc6c785ee769c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_294607",
+        "type": "series",
+        "title": "Trinity",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=oMeVvhr7GZw",
+        "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+        "rating": 6.0,
+        "release_date": "2026-12-01",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "War & Politics",
+            "Drama",
+            "Crime"
+        ],
+        "cast": [
+            {
+                "name": "Gugu Mbatha-Raw",
+                "image": "https://image.tmdb.org/t/p/w185/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg"
+            },
+            {
+                "name": "Richard Madden",
+                "image": "https://image.tmdb.org/t/p/w185/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg"
+            },
+            {
+                "name": "J. D. Pardo",
+                "image": "https://image.tmdb.org/t/p/w185/uS616imhPsa4kt8veloLGQffx6f.jpg"
+            },
+            {
+                "name": "Marcia Gay Harden",
+                "image": "https://image.tmdb.org/t/p/w185/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg"
+            }
+        ],
+        "details": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/c8431eb1f41620b2ee713ad07e32830a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/c8431eb1f41620b2ee713ad07e32830a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_217472",
+        "type": "series",
+        "title": "Against All Odds",
+        "release_year": 2023,
+        "original_language": "ru",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/u8PaM3UW1fc6i5r1WJ2x0guvJbN.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6yAHkiKGSfqSad0Ont6XdLVtLZS.jpg",
+        "rating": 7.7,
+        "release_date": "2023-01-02",
+        "runtime": "24 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Nikolai Dobrynin",
+                "image": "https://image.tmdb.org/t/p/w185/4qnIfnwHb7BytBcqYgTxV3kG08a.jpg"
+            },
+            {
+                "name": "Alexandra Ursuliak",
+                "image": "https://image.tmdb.org/t/p/w185/71NvE9zEasEqEQkiHVT74ZbIcBS.jpg"
+            },
+            {
+                "name": "Sergey Lavygin",
+                "image": "https://image.tmdb.org/t/p/w185/19JANFNWV1G5hZxTanSUYrb3Bqc.jpg"
+            },
+            {
+                "name": "Sergey Styopin",
+                "image": "https://image.tmdb.org/t/p/w185/tnuaMYF24HA5oAP4UXhn7uG1yP8.jpg"
+            },
+            {
+                "name": "Vasilina Yuskovets",
+                "image": "https://image.tmdb.org/t/p/w185/7y2DXAOKLOqIQWF7TwJDJIYCj1N.jpg"
+            }
+        ],
+        "details": "Zakhar is the head of a big family who spent all his life living in a village in a private house. He is also the only one who refused to sell the land for the construction of a new residential complex. After all, not only his right to private property but also his happy memories are under threat: the old forest he knew since he was little was cut down, and the pond where he used to fish with his father was drained. Moreover, his grandson fell in love with the developer's daughter! While life seems to fall completely apart, Zakhar, together with his family, decides to stand his ground to the very end against urban developers, dissatisfied tenants of the newly built high-rise, and total injustice.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/21/30ace3b7c33a7a2ea23cc3d083ed4460-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/21/30ace3b7c33a7a2ea23cc3d083ed4460-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=NdQUtuFa_xs_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=NdQUtuFa_xs_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
             }
         ],
         "_source_site": "themoviebox"
