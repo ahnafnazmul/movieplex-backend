@@ -72177,5 +72177,120 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1625106",
+        "type": "movie",
+        "title": "Permafrost",
+        "release_year": 2026,
+        "original_language": "sv",
+        "video_trailer": "https://www.youtube.com/watch?v=G18Dztgn81c",
+        "poster": "https://image.tmdb.org/t/p/w500/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+        "rating": 6.7,
+        "release_date": "2026-12-10",
+        "runtime": "105 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Action",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Björn Gustafsson",
+                "image": "https://image.tmdb.org/t/p/w185/yehsnalYZBB3s5yYbo1RhIIxkdP.jpg"
+            },
+            {
+                "name": "Aliette Opheim",
+                "image": "https://image.tmdb.org/t/p/w185/waFUEGAL58vlAiQe0q3FjdUwsLX.jpg"
+            },
+            {
+                "name": "Bahador Foladi",
+                "image": "https://image.tmdb.org/t/p/w185/iciyiV1tj2osd3JTOInoc24e4r3.jpg"
+            },
+            {
+                "name": "Marie Richardson",
+                "image": "https://image.tmdb.org/t/p/w185/y2zq5XV66m5IKGkPbT5VZ8n0s23.jpg"
+            },
+            {
+                "name": "Vera Vitali",
+                "image": "https://image.tmdb.org/t/p/w185/haEZ30hA9rROlaiUs0IfpDLbWwX.jpg"
+            }
+        ],
+        "details": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/13/b69edf105209f2b19d10ef9598d91d3c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/13/b69edf105209f2b19d10ef9598d91d3c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_939541",
+        "type": "movie",
+        "title": "Christmas at the Kringles",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=IsGccGqcNNE",
+        "poster": "https://image.tmdb.org/t/p/w500/oVxkhheRVWSacimUZBuMemQX85E.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/k3S20laYwvbJfC7bGRnb5lAejBG.jpg",
+        "rating": 4.9,
+        "release_date": "2026-10-29",
+        "runtime": "100 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Action",
+            "Horror",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Ron Livingston",
+                "image": "https://image.tmdb.org/t/p/w185/pr5CjWnkaf5WKTIYh8wtNufjmyb.jpg"
+            },
+            {
+                "name": "Rachel Bilson",
+                "image": "https://image.tmdb.org/t/p/w185/jlacH60rFke82EfuvFqgjcxPIx0.jpg"
+            },
+            {
+                "name": "Rob Riggle",
+                "image": "https://image.tmdb.org/t/p/w185/hQgOp8vWxl6KPZbqzKSSL4k6G1j.jpg"
+            },
+            {
+                "name": "Arden Myrin",
+                "image": "https://image.tmdb.org/t/p/w185/zJ0CqYNRWIcfZedYjYj1oRiBUov.jpg"
+            },
+            {
+                "name": "Thomas Lennon",
+                "image": "https://image.tmdb.org/t/p/w185/s8pw7BfuMxN7P0p5XJ9POfod7zW.jpg"
+            }
+        ],
+        "details": "After moving to a quiet suburban neighborhood, the Seversons meet the Kringles, a family that celebrates Christmas year-round. When Mark, the father, discovers the Kringles' sinister yuletide intentions, he teams up with a badass Santa in a high-stakes, action-packed fight to save his family.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/14/cc29d280bc37cd8b4579ef01dd179cf4-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/14/cc29d280bc37cd8b4579ef01dd179cf4-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
