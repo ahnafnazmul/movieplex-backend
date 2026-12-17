@@ -37828,7 +37828,8 @@
             "English",
             "Science Fiction",
             "Action",
-            "Adventure"
+            "Adventure",
+            "Hindi"
         ],
         "cast": [
             {
@@ -37859,6 +37860,18 @@
                 "player_url": "https://turbovidhls.com/t/6a69f9982facb",
                 "source_site": "rtally",
                 "source_domain": "turbovidhls.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/09/14/2be17617ccb1b7c114bb946d64f34b8f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/09/14/2be17617ccb1b7c114bb946d64f34b8f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "rtally"
@@ -38501,6 +38514,18 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/29/135db02048602e601b70a1a06e38dba2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/08/12/9dc34deb7bcc4db15091701edac478b4-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/08/12/9dc34deb7bcc4db15091701edac478b4-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
@@ -50715,7 +50740,8 @@
             "English",
             "Mystery",
             "Sci-Fi & Fantasy",
-            "Action & Adventure"
+            "Action & Adventure",
+            "War & Politics"
         ],
         "cast": [
             {
@@ -60872,6 +60898,42 @@
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/15/3703e6fe566b143323a5a88dbd042096-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/5290e441e62a62dba5a693169f85a98e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/e8ad3d3faa6ea43d2736dd7a8851a700-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/b84e0fc92e1f0edd5f9d8afe66a2ce9e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/b81212af60dd67ab39e14e2db1550b86-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/8e87811bcd7710fbdb3ca927cd136ab1-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/600cb127a79277793f74a09feb218d93-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -67281,6 +67343,12 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://bcdn.hakunaymatata.com/reelshort/09fd44aa2dfa8d7dead61d6afd41a731.mp4?sign=4b2a7c06f325dbb8579c5ebbe14d4c64&t=1796784118",
+                "source_site": "themoviebox",
+                "source_domain": "bcdn.hakunaymatata.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://bcdn.hakunaymatata.com/reelshort/09fd44aa2dfa8d7dead61d6afd41a731.mp4?sign=2bc5b186b58a1953bda64a17441cf5ed&t=1797527066",
                 "source_site": "themoviebox",
                 "source_domain": "bcdn.hakunaymatata.com"
             }
