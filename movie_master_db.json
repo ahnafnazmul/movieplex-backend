@@ -54783,6 +54783,54 @@
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/01/391a58c2742758fe2c4fba00e4d7e4ba-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/cc197e8f2e486050014a187460669650-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/e9087216b1e211066bebc2c3abf0b8ad-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/1f261de4bfafdf6d9c3e13d46156402d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/7ab3da2dea18e4cc12bf6701068f0bb1-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/659af959b05172f10a5410c70f6dd4c3-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/51ab9b3dc092b201e8535552e9b13d56-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/19150a7a13f681984dbc7a5b53c5bfcf-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/23/46fc7808e5b3ad4cb3e2844d4548aeab-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -73329,6 +73377,249 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/21/19ef1a19c7424e8351692954bbab5618-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_13892",
+        "type": "series",
+        "title": "Sense and Sensibility",
+        "release_year": 2008,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=U8r117P9CiI",
+        "poster": "https://image.tmdb.org/t/p/w500/9HGyolvtDYHQBhGrdICViYSXVST.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/kZXRChfXnj6fMHZazE8IBq1KIn5.jpg",
+        "rating": 7.5,
+        "release_date": "2008-01-01",
+        "runtime": "52 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Hattie Morahan",
+                "image": "https://image.tmdb.org/t/p/w185/hrgiUfA0a0Lms2ZJhNIv2Xy7urP.jpg"
+            },
+            {
+                "name": "Charity Wakefield",
+                "image": "https://image.tmdb.org/t/p/w185/MMphz9vtZuHcgMh7YrP4vngpnz.jpg"
+            },
+            {
+                "name": "Dan Stevens",
+                "image": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+            },
+            {
+                "name": "David Morrissey",
+                "image": "https://image.tmdb.org/t/p/w185/gj7ENB9pBobXA3wMfw6uKcWr2GM.jpg"
+            },
+            {
+                "name": "Lucy Boynton",
+                "image": "https://image.tmdb.org/t/p/w185/znBMEv0NmBewhZWHUopmzEIYVyY.jpg"
+            }
+        ],
+        "details": "Sense and Sensibility is a 2008 British television drama, based on Jane Austen's 1811 novel of the same name. The screenplay was written by Andrew Davies, who said that the aim of the series was to make viewers forget Ang Lee's 1995 film version. As such, this series was more overtly sexual than previous Austen adaptations, and Davies included scenes featuring a seduction and a duel that are suggested in Austen's novel but absent from the feature film.\n\nA story of two sisters attempting to find happiness in the tightly structured society of 18th century England. Elinor, disciplined, restrained and very conscious of the manners of the day, represents sense. Outspoken, impetuous, emotional Marianne represents sensibility.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/04/3f1f8d87c836fc503cedeaa5f49b2a8a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/04/3f1f8d87c836fc503cedeaa5f49b2a8a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1792577",
+        "type": "movie",
+        "title": "Kapan Punya Anak?",
+        "release_year": 2026,
+        "original_language": "id",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/8IR4nv4AvzA4qMrTlskrqobeGYz.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/lfO9bsXgLLvr9etueNFlRAbMBVP.jpg",
+        "rating": 0.0,
+        "release_date": "2026-11-14",
+        "runtime": "108 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Drama",
+            "Romance"
+        ],
+        "cast": [
+            {
+                "name": "Acha Septriasa",
+                "image": "https://image.tmdb.org/t/p/w185/i2YyswcdHxIqsaHjtNAhK5pQwkY.jpg"
+            },
+            {
+                "name": "Andri Mashadi",
+                "image": "https://image.tmdb.org/t/p/w185/A4pylDeQctiJ98lNYOJel0hs7ad.jpg"
+            },
+            {
+                "name": "Ade Herlina",
+                "image": "https://image.tmdb.org/t/p/w185/mncoXJRpeJK3QYDFUSG7Dxg2LLw.jpg"
+            },
+            {
+                "name": "Indra Birowo",
+                "image": "https://image.tmdb.org/t/p/w185/yCiZHqLQrfvNgbBNeGLMVgrpN8K.jpg"
+            },
+            {
+                "name": "Agnes Naomi Shivapriya",
+                "image": "https://image.tmdb.org/t/p/w185/r3JASCNu3d2tLJmR3mV19jC7303.jpg"
+            }
+        ],
+        "details": "The marriage of Alma and Pandu is constantly haunted by the question of when they will have children—a question that, as we all know, has no answer.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/16/cbc86042f4646e59e4b3efab42936d7d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/16/cbc86042f4646e59e4b3efab42936d7d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/f71e2bea27c653b6cbc118d5123f766b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/75dd808ce360df124e92c847f8087ba1-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/f59bdcf231ce972a43be93e025423f99-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_224021",
+        "type": "series",
+        "title": "The Åre Murders",
+        "release_year": 2025,
+        "original_language": "sv",
+        "video_trailer": "https://www.youtube.com/watch?v=BY7ChjDm0GY",
+        "poster": "https://image.tmdb.org/t/p/w500/9hUh2yK71us4uO3cKeDq9ONu69.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
+        "rating": 6.6,
+        "release_date": "2025-02-06",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Crime",
+            "Mystery"
+        ],
+        "cast": [
+            {
+                "name": "Carla Sehn",
+                "image": "https://image.tmdb.org/t/p/w185/oZfpmS6mmsUtv1rC72F8ZzrvcVF.jpg"
+            },
+            {
+                "name": "Kardo Razzazi",
+                "image": "https://image.tmdb.org/t/p/w185/98ORKOZFDEDjutqAcARyr4ITE8K.jpg"
+            },
+            {
+                "name": "Charlie Gustafsson",
+                "image": "https://image.tmdb.org/t/p/w185/ac6aXbihuOKr4KsU9imnY4WjCvq.jpg"
+            },
+            {
+                "name": "Francisco Sobrado",
+                "image": "https://image.tmdb.org/t/p/w185/bXWcYHhc2hu6OYzEbdTfsgtjblF.jpg"
+            },
+            {
+                "name": "Maxida Märak",
+                "image": "https://image.tmdb.org/t/p/w185/7qAelkb3hKe3hpdsJ93G1Re6rwH.jpg"
+            }
+        ],
+        "details": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/02/06/cc5704437193a3d3b88b8fe699936559-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/02/06/cc5704437193a3d3b88b8fe699936559-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1773322",
+        "type": "movie",
+        "title": "Christmas Delivered",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/nqaVaz8wTUwV2UNjjxJ46CjEaqV.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2ebQ2DwotMtlAoH7FmGAVAmvXWy.jpg",
+        "rating": 6.7,
+        "release_date": "2026-11-26",
+        "runtime": "84 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Comedy",
+            "TV Movie"
+        ],
+        "cast": [
+            {
+                "name": "Autumn Reeser",
+                "image": "https://image.tmdb.org/t/p/w185/ftDOWocmtT9YSZhV6bVrbsywIad.jpg"
+            },
+            {
+                "name": "Jenny Steele",
+                "image": "https://image.tmdb.org/t/p/w185/tVVyb9X1ikB7ITo07sD7DMzmEkD.jpg"
+            },
+            {
+                "name": "Wes Brown",
+                "image": "https://image.tmdb.org/t/p/w185/3ZYBFaceV0SV3lfYlO8RjIB9JvL.jpg"
+            },
+            {
+                "name": "Linda Darlow",
+                "image": "https://image.tmdb.org/t/p/w185/772LteU4MZU1hLIT4ZRBdAyUpq2.jpg"
+            }
+        ],
+        "details": "While visiting her grandmother in Canada for Christmas, Kimberly helps a local tree farmer fix his struggling delivery app, discovering unexpected romance and questioning the direction of her own life.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/28/b13828bc627dde34de0c3af9ffa81773-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/28/b13828bc627dde34de0c3af9ffa81773-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
