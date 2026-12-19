@@ -68428,6 +68428,42 @@
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/05/31/a7dd4a48a90b2d37b01a5d1bd5404959-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/15/0bb948da440ddb3edccfd8e07eb72c39-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/15/ec9163159702bf5b0ba9bea4af7d5553-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/15/d46f1ecd1d13f14fa971479c690f6f9a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/15/70fe1ac82e43f10b01e71b9b1b0d2eee-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/15/b94211afab26df889bed7310d8139ed2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/15/eb71fedd21fb86a854fbb348fed371f0-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -74156,6 +74192,204 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/01/31e37effead40f57d9b958d12558e99b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_334470",
+        "type": "series",
+        "title": "It Gets Worse",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=Mio_gvujdXI",
+        "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg",
+        "rating": 6.4,
+        "release_date": "2026-10-22",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Comedy",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Leo Reich",
+                "image": "https://image.tmdb.org/t/p/w185/hejgDFhndTmvidF50E74jw4YgSA.jpg"
+            },
+            {
+                "name": "Emily Fairn",
+                "image": "https://image.tmdb.org/t/p/w185/1weuKrWNPmZaT0ntdqeRiF9E4W3.jpg"
+            },
+            {
+                "name": "Olive Gray",
+                "image": "https://image.tmdb.org/t/p/w185/iPq2rKuwO5mSPdAXgLvyhVvUGJ.jpg"
+            }
+        ],
+        "details": "After being evicted, dysfunctional besties Ethan, Abi and Sam stumble through their twenties, clinging to friendship as the world falls apart.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/22/7336d318bfd42f967cdb819833b564c1-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/22/7336d318bfd42f967cdb819833b564c1-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_14447",
+        "type": "series",
+        "title": "L for Love",
+        "release_year": 2000,
+        "original_language": "pl",
+        "video_trailer": "https://www.youtube.com/watch?v=y7XhF9IU6CU",
+        "poster": "https://image.tmdb.org/t/p/w500/8agoxhXGlv6ICYa733bDrfKnJ3.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/jZhbWvp8tNrCA1zTyQQGPh0kabG.jpg",
+        "rating": 4.0,
+        "release_date": "2000-11-04",
+        "runtime": "40 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Soap"
+        ],
+        "cast": [
+            {
+                "name": "Rafał Mroczek",
+                "image": "https://image.tmdb.org/t/p/w185/yeKwBO7WDrYGNn0qEkFMCxrApbv.jpg"
+            },
+            {
+                "name": "Teresa Lipowska",
+                "image": "https://image.tmdb.org/t/p/w185/gaubXaMiAbMfiwR7NDZehOEHziR.jpg"
+            },
+            {
+                "name": "Dominika Ostałowska",
+                "image": "https://image.tmdb.org/t/p/w185/9OmnblratrrvRJsPSyZnKaZ03Rk.jpg"
+            },
+            {
+                "name": "Małgorzata Pieńkowska",
+                "image": "https://image.tmdb.org/t/p/w185/allkBPWf3Y3yO7kRF87ag1s7riH.jpg"
+            },
+            {
+                "name": "Marcin Mroczek",
+                "image": "https://image.tmdb.org/t/p/w185/grTnvKoacJ4TbYztKHhbyot7dQZ.jpg"
+            }
+        ],
+        "details": "M jak miłość is a Polish soap opera, revolving around the multiple generations of the Mostowiak family. The series premiered on November 4, 2000 on TVP2, primarily as a weekly drama, and after one season shifting into a new timeslot and extending to two episodes per week. For the last few years the show has been the most watched drama on Polish television. Its popularity led to a Russian adaptation, entitled Lyubov kak Lyubov.\n\nThe series is also broadcast on the international channel TVP Polonia with English subtitles.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/09/16/3e84b772a2862015db9df2e967b6f0b9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/09/16/3e84b772a2862015db9df2e967b6f0b9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/b3c7e1aa0212d5877a6a85d85cbaf16f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/c0b95f1715d3590287e3f9941f0ab081-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/5e26a94bb5ad44d3af89d80d7d6dba81-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/fd9ddd2d754268dbbe5207e3d3652ec9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/341521be53333b112f57314981c38e8f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/3526d44f7baddbf1b61499de7ba05bc1-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1126097",
+        "type": "movie",
+        "title": "Charlie Harper",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=Syp1bGpWTSs",
+        "poster": "https://image.tmdb.org/t/p/w500/9Nf8Pluoi1JrT6S0qDsDMndFnlz.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wNj3vgm13CyKb04xIq7NQ8zTY1e.jpg",
+        "rating": 6.1,
+        "release_date": "2026-09-24",
+        "runtime": "102 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Nick Robinson",
+                "image": "https://image.tmdb.org/t/p/w185/w0eRVqmfdLs3zHogvF0CHDSak5S.jpg"
+            },
+            {
+                "name": "Emilia Jones",
+                "image": "https://image.tmdb.org/t/p/w185/vQHfiR6bSKf7bJcYyDvfUSXlB9Q.jpg"
+            },
+            {
+                "name": "Kareemah Muhammad",
+                "image": "https://image.tmdb.org/t/p/w185/aOYbimgGSIS3kO7v5SHyQY5moex.jpg"
+            },
+            {
+                "name": "Ja'Quan Monroe-Henderson",
+                "image": "https://image.tmdb.org/t/p/w185/sQqkVUIyfu0lpr6XTvNNPsYkLGW.jpg"
+            },
+            {
+                "name": "Sebastian Delascasas",
+                "image": "https://image.tmdb.org/t/p/w185/saM21YQ1DzDZmnwCGp0DE2Xao7t.jpg"
+            }
+        ],
+        "details": "As an ambitious chef and her struggling partner move to a new city to start fresh, the stark divide in their drives tests the limits of their love.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/27/f28a8d22a57a74f3fd2f3d5345908dc1-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/27/f28a8d22a57a74f3fd2f3d5345908dc1-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
