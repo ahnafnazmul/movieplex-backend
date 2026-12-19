@@ -74046,5 +74046,120 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_336108",
+        "type": "series",
+        "title": "Grifters",
+        "release_year": 2026,
+        "original_language": "pt",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+        "rating": 6.3,
+        "release_date": "2026-12-09",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Crime"
+        ],
+        "cast": [
+            {
+                "name": "Samuel Naor",
+                "image": "https://image.tmdb.org/t/p/w185/u3ZUwx6HbI9hXGCTKiBkEUrccR4.jpg"
+            },
+            {
+                "name": "Giovanna Cremonezi",
+                "image": "https://image.tmdb.org/t/p/w185/sH0QsQdQeVFO7Bs6MPINec7EP6D.jpg"
+            },
+            {
+                "name": "Traplaudo",
+                "image": "https://image.tmdb.org/t/p/w185/czII91jWOLE3yOqC6Zo376elvxl.jpg"
+            },
+            {
+                "name": "MC Chaverin",
+                "image": "https://image.tmdb.org/t/p/w185/tzXmqLtNQGagX5GBm6T70HgK0Pw.jpg"
+            },
+            {
+                "name": "MC Drika",
+                "image": "https://image.tmdb.org/t/p/w185/pYd5DFVFLGDbWMdawWtRjWaU8nw.jpg"
+            }
+        ],
+        "details": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/09/c9c38c31c6c13aa5b2570a791a6b503a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/09/c9c38c31c6c13aa5b2570a791a6b503a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_315837",
+        "type": "movie",
+        "title": "Ghost in the Shell",
+        "release_year": 2017,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=5XnptKCeaJE",
+        "poster": "https://image.tmdb.org/t/p/w500/zCtL3UBgCoZzd7XTVGhvl6XY75E.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dDVqfmCzSy3TKSmiS2pJ9QB5E3P.jpg",
+        "rating": 6.1,
+        "release_date": "2017-03-29",
+        "runtime": "107 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Science Fiction",
+            "Drama",
+            "Action"
+        ],
+        "cast": [
+            {
+                "name": "Scarlett Johansson",
+                "image": "https://image.tmdb.org/t/p/w185/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+            },
+            {
+                "name": "Takeshi Kitano",
+                "image": "https://image.tmdb.org/t/p/w185/6pnXXkCx8wkCHvOrcWjaY58KA7k.jpg"
+            },
+            {
+                "name": "Pilou Asbæk",
+                "image": "https://image.tmdb.org/t/p/w185/hUJAtjbYG7rqm54aoWtNWeeKjTY.jpg"
+            },
+            {
+                "name": "Michael Pitt",
+                "image": "https://image.tmdb.org/t/p/w185/mKSjyfqcXTVjFhIFw6Esjlz1Tps.jpg"
+            },
+            {
+                "name": "Chin Han",
+                "image": "https://image.tmdb.org/t/p/w185/3XJXmYm6r4Hvm3izOArU58fhQrT.jpg"
+            }
+        ],
+        "details": "In the near future, Major is the first of her kind: a human saved from a terrible crash, then cyber-enhanced to be a perfect soldier devoted to stopping the world's most dangerous criminals.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/01/31e37effead40f57d9b958d12558e99b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/01/31e37effead40f57d9b958d12558e99b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
