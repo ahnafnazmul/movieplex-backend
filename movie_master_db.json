@@ -73815,5 +73815,236 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_332657",
+        "type": "series",
+        "title": "Route 187",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=r-x0zCk3f64",
+        "poster": "https://image.tmdb.org/t/p/w500/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/Agx8RmlBBDJrlH9MyUOd5JYYZPS.jpg",
+        "rating": 6.8,
+        "release_date": "2026-09-16",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Crime",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Rico Ball",
+                "image": "https://image.tmdb.org/t/p/w185/yU6shm32hLfDgnNIKMR2sphap4A.jpg"
+            },
+            {
+                "name": "Clark Moore",
+                "image": "https://image.tmdb.org/t/p/w185/xhjFpYm51s9on9IRMiEMGdWEjfs.jpg"
+            },
+            {
+                "name": "Cuyle Carvin",
+                "image": "https://image.tmdb.org/t/p/w185/6TFz6bsOAdMkcN17IyAg41uNAzd.jpg"
+            },
+            {
+                "name": "Christopher Livingstone",
+                "image": "https://image.tmdb.org/t/p/w185/nQfrQzgMBg81dlIZ64S2lye75Co.jpg"
+            },
+            {
+                "name": "Josef Cannon",
+                "image": "https://image.tmdb.org/t/p/w185/s1RP7bSwV4KFUNfK01p9Z087dSs.jpg"
+            }
+        ],
+        "details": "Citizens combat urban violence until a bus driver and student's murders by thugs spark outrage, leading authorities to hunt the culprits captured on video.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/09/16/0b8a504b179bfcb4977d1deb517be0af-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/09/16/0b8a504b179bfcb4977d1deb517be0af-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_19404",
+        "type": "movie",
+        "title": "Dilwale Dulhania Le Jayenge",
+        "release_year": 1995,
+        "original_language": "hi",
+        "video_trailer": "https://www.youtube.com/watch?v=oIZ4U21DRlM",
+        "poster": "https://image.tmdb.org/t/p/w500/lfRkUr7DYdHldAqi3PwdQGBRBPM.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/84beTJf26mfhoasUlKSOiNSutyS.jpg",
+        "rating": 8.5,
+        "release_date": "1995-10-20",
+        "runtime": "190 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Comedy",
+            "Drama",
+            "Romance"
+        ],
+        "cast": [
+            {
+                "name": "Kajol",
+                "image": "https://image.tmdb.org/t/p/w185/h4m0TkDuEMCUNaPrQxMRyFb2AQ7.jpg"
+            },
+            {
+                "name": "Shah Rukh Khan",
+                "image": "https://image.tmdb.org/t/p/w185/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
+            },
+            {
+                "name": "Amrish Puri",
+                "image": "https://image.tmdb.org/t/p/w185/uhMGFS7tuG71LDv2wk9LfZZ4EG6.jpg"
+            },
+            {
+                "name": "Farida Jalal",
+                "image": "https://image.tmdb.org/t/p/w185/tJdqL4BRSAWVFX1W6cmwxFs9IFh.jpg"
+            },
+            {
+                "name": "Anupam Kher",
+                "image": "https://image.tmdb.org/t/p/w185/kgU5Ap1Kf9RnicB5DMcXEZqed2f.jpg"
+            }
+        ],
+        "details": "Raj is a rich, carefree, happy-go-lucky second generation NRI. Simran is the daughter of Chaudhary Baldev Singh, who in spite of being an NRI is very strict about adherence to Indian values. Simran has left for India to be married to her childhood fiancé. Raj leaves for India with a mission at his hands, to claim his lady love under the noses of her whole family. Thus begins a saga.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/06/14/55bf560798d9df84487cfbc50d29ac57-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/06/14/55bf560798d9df84487cfbc50d29ac57-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1291608",
+        "type": "movie",
+        "title": "Dhurandhar",
+        "release_year": 2025,
+        "original_language": "hi",
+        "video_trailer": "https://www.youtube.com/watch?v=o--C7AH5SuI",
+        "poster": "https://image.tmdb.org/t/p/w500/8FHOtUpNIk5ZPEay2N2EY5lrxkv.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/snYOXem8pUGOffnLbbGq4aB1pg4.jpg",
+        "rating": 7.3,
+        "release_date": "2025-12-05",
+        "runtime": "214 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Action",
+            "Crime",
+            "Thriller"
+        ],
+        "cast": [
+            {
+                "name": "Ranveer Singh",
+                "image": "https://image.tmdb.org/t/p/w185/sRiwLmhduFghJo8U2coUafnDD4C.jpg"
+            },
+            {
+                "name": "Akshaye Khanna",
+                "image": "https://image.tmdb.org/t/p/w185/kRPLQ908NrKejOwG6i3ypBd9qDq.jpg"
+            },
+            {
+                "name": "R. Madhavan",
+                "image": "https://image.tmdb.org/t/p/w185/gaDrAdXxIrbBRCd9cX8YvJDEuLb.jpg"
+            },
+            {
+                "name": "Arjun Rampal",
+                "image": "https://image.tmdb.org/t/p/w185/1F81WNcVV5cW9O4D5Otk1Y2WHV9.jpg"
+            },
+            {
+                "name": "Sanjay Dutt",
+                "image": "https://image.tmdb.org/t/p/w185/70viNBvKHpX1kMZcfIwULqWnfdM.jpg"
+            }
+        ],
+        "details": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/09/11/1329baad506ae6130778cef53d2d2cbb-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/09/11/1329baad506ae6130778cef53d2d2cbb-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_212957",
+        "type": "series",
+        "title": "Shark: The Storm",
+        "release_year": 2025,
+        "original_language": "ko",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/iG7BrHe92jVFNAHMsFxsvBA9NL8.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/95WN7H6jyzpvZ6UOojrfocKNMuK.jpg",
+        "rating": 7.5,
+        "release_date": "2025-05-15",
+        "runtime": "25 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Crime",
+            "Action & Adventure"
+        ],
+        "cast": [
+            {
+                "name": "Kim Min-seok",
+                "image": "https://image.tmdb.org/t/p/w185/oZNJCOMEqFPzN4xSSGulE62gUMZ.jpg"
+            },
+            {
+                "name": "Lee Hyun-wook",
+                "image": "https://image.tmdb.org/t/p/w185/gu1sSYADankzaBQudyRhiL3mCuf.jpg"
+            },
+            {
+                "name": "Jung Won-chang",
+                "image": "https://image.tmdb.org/t/p/w185/1rmdrN0gbQuLfPrw18BUQarD8o0.jpg"
+            },
+            {
+                "name": "Bae Myeong-jin",
+                "image": "https://image.tmdb.org/t/p/w185/68AkkQoCWjh4zkekhn3SvQcVhy0.jpg"
+            },
+            {
+                "name": "Lee Jung-hyun",
+                "image": "https://image.tmdb.org/t/p/w185/2LJKgRqFczkhRSGJiVPdvy6ENpe.jpg"
+            }
+        ],
+        "details": "An action noir about the life of Cha Woo-sol, who was born again after meeting martial arts champion Jeong Do-hyeon in a juvenile prison.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/05/16/75e4a1573a2043e4bc3d3f709c5a9323-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/05/16/75e4a1573a2043e4bc3d3f709c5a9323-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
