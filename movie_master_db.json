@@ -67483,6 +67483,12 @@
                 "player_url": "https://bcdn.hakunaymatata.com/reelshort/09fd44aa2dfa8d7dead61d6afd41a731.mp4?sign=2bc5b186b58a1953bda64a17441cf5ed&t=1797527066",
                 "source_site": "themoviebox",
                 "source_domain": "bcdn.hakunaymatata.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://bcdn.hakunaymatata.com/reelshort/09fd44aa2dfa8d7dead61d6afd41a731.mp4?sign=5a284ae4bac40d426624ae7c6313b22a&t=1797757585",
+                "source_site": "themoviebox",
+                "source_domain": "bcdn.hakunaymatata.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -72719,6 +72725,24 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/06/470aa703866ff42f0e73b4ac319f1375-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/24767a1f702305aad5b61afd3e5640e8-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/d8908e9b7d457450661e6e2bbf116213-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/2763156313a053084ec483a77e6ca89e-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
