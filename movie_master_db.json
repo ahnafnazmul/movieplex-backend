@@ -17212,7 +17212,8 @@
             "Hindi",
             "Science Fiction",
             "Adventure",
-            "Action"
+            "Action",
+            "English"
         ],
         "cast": [
             {
@@ -17249,6 +17250,30 @@
                 "player_url": "https://macdn.aoneroom.com/media/vone/2025/07/08/ba9df9bc7a1d68e8ad7d0c45661e039a-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/11/d947806a482ef72e18970934655f983d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/11/d947806a482ef72e18970934655f983d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=LnKEtZe7Nd4_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=LnKEtZe7Nd4_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -74780,6 +74805,214 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/0f8b424dce5f916d69d2c951fac7f0d0-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_305156",
+        "type": "series",
+        "title": "Lust",
+        "release_year": 2026,
+        "original_language": "th",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/7PvzBWMmLXmRIo2DhRF9hhvGele.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/cPQdzgWaKlBfcLaFgA1k9QJsIOm.jpg",
+        "rating": 10.0,
+        "release_date": "2026-12-17",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Phattharapon Dejpongwaranon",
+                "image": "https://image.tmdb.org/t/p/w185/dVWr4GhFyQXQW40pAEk9Lz7yUiM.jpg"
+            },
+            {
+                "name": "Palat Chayutnitiroj",
+                "image": "https://image.tmdb.org/t/p/w185/kTQpEGbDa1WTQNIB7T1tAtaJaRU.jpg"
+            },
+            {
+                "name": "Buranrat Hombutre",
+                "image": "https://image.tmdb.org/t/p/w185/AvdJA17NK8A7LiuY6mbtAK6G9b5.jpg"
+            },
+            {
+                "name": "Wachirawit Pantha",
+                "image": "https://image.tmdb.org/t/p/w185/k9dikTuGi2OmBtR26ivz0teyfVu.jpg"
+            },
+            {
+                "name": "Bovorn Kongnawdee",
+                "image": "https://image.tmdb.org/t/p/w185/qLoW6edOBCSgKuErScj8FSIOHut.jpg"
+            }
+        ],
+        "details": "Traded to settle his father's huge casino debt, Talay braces for cruelty from his powerful new keeper, Akin—but finds unexpected care instead.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/985b5f0621571ad4e3f55a86018c0e6b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/985b5f0621571ad4e3f55a86018c0e6b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/19/02840150d738ef0f9fabeb952578da9e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/19/a372d20a3fba44d03e9b32ceab6e3f93-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/19/79ea48b04c0a78973edf641b2ea0facd-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/19/f786b0c8f36055b690fd81cbd146a6ba-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/19/db81a8f368dc7580676648db31b591c7-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/19/4d207aab780d6b656963a8a31e506cb3-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_233742",
+        "type": "series",
+        "title": "Newtopia",
+        "release_year": 2025,
+        "original_language": "ko",
+        "video_trailer": "https://www.youtube.com/watch?v=HtaaO9D9ZcU",
+        "poster": "https://image.tmdb.org/t/p/w500/cIC36RA59lg9ruYtPc7UA3f72yy.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/olRPEYjyjzoMAODjOMjF2K1VlzO.jpg",
+        "rating": 8.0,
+        "release_date": "2025-02-07",
+        "runtime": "55 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Park Jeong-min",
+                "image": "https://image.tmdb.org/t/p/w185/o0IKTRpUgNILXzWtskyMJM1NG4j.jpg"
+            },
+            {
+                "name": "JISOO",
+                "image": "https://image.tmdb.org/t/p/w185/yMewBOV3obNFI7UuCkb8pJXjiWW.jpg"
+            },
+            {
+                "name": "Im Sung-jae",
+                "image": "https://image.tmdb.org/t/p/w185/ncRZs8msrPP3oS8KbZsvsXeq4VJ.jpg"
+            },
+            {
+                "name": "Kim Jun-han",
+                "image": "https://image.tmdb.org/t/p/w185/sGEVz3KHa7LVuD0YOvMa4X3Q6fE.jpg"
+            },
+            {
+                "name": "Kang Young-suk",
+                "image": "https://image.tmdb.org/t/p/w185/aOxtw3g5NPzMaRt28jzFT4IoSG5.jpg"
+            }
+        ],
+        "details": "Jae-yoon, a late military enlistee, and his girlfriend, Young-joo, break up over the phone over growing misunderstandings. But a zombie outbreak rocks the world. A national emergency is declared, a plane crashes in the city center, and Jae-yoon and his unit get trapped on top of a Seoul skyscraper. Young-joo risks the zombie-filled streets to find him. Can their love survive the apocalypse?",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/01/19/7bc7e3fb8b02c71e6a3ad46eef221ba2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/01/19/7bc7e3fb8b02c71e6a3ad46eef221ba2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_278573",
+        "type": "series",
+        "title": "Perfect Crown",
+        "release_year": 2026,
+        "original_language": "ko",
+        "video_trailer": "https://www.youtube.com/watch?v=MOXFNE9x1G4",
+        "poster": "https://image.tmdb.org/t/p/w500/ocXkHSslrSWMz2ZJGl5MjF6dQr3.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6ekykPwvAywJRjFEnUoCFWTO9O3.jpg",
+        "rating": 8.9,
+        "release_date": "2026-04-10",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Comedy",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "IU",
+                "image": "https://image.tmdb.org/t/p/w185/moZiUEc02xTy0qI038ZoS9o5szf.jpg"
+            },
+            {
+                "name": "Byeon Woo-seok",
+                "image": "https://image.tmdb.org/t/p/w185/iACGQCFJZUMsy4ywEzNiPokXFB9.jpg"
+            },
+            {
+                "name": "Steve Sanghyun Noh",
+                "image": "https://image.tmdb.org/t/p/w185/wdevvu2YLIvAPVEkScjO9JGbioq.jpg"
+            },
+            {
+                "name": "Gong Seung-yeon",
+                "image": "https://image.tmdb.org/t/p/w185/udpCZrF7LCI434PxureBrdZeOf7.jpg"
+            },
+            {
+                "name": "Yoo Su-bin",
+                "image": "https://image.tmdb.org/t/p/w185/vulO1ngz0s3jUBXQbW2ADuyK3Fa.jpg"
+            }
+        ],
+        "details": "In 21st-century Korea under a constitutional monarchy, a chaebol heiress with everything but status tries to take control of her future after crossing paths with a lonely prince with nothing but his title. Together, bound by a contract marriage, they begin a class-defying romance to rewrite destiny.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/02/03/17e133c57ffd5e3d315688c68383a9d0-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/02/03/17e133c57ffd5e3d315688c68383a9d0-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
