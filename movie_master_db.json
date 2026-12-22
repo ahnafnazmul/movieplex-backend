@@ -35303,6 +35303,18 @@
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/05/01e250327331d10d2a9a40ab8b4069f9-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/28/3c7f2b6262de1e3ecb6ce200e3aeda09-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/28/3c7f2b6262de1e3ecb6ce200e3aeda09-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -61468,6 +61480,66 @@
                 "player_url": "https://embedorigin.cc/e/7w2ya1pk2um0",
                 "source_site": "rtally",
                 "source_domain": "embedorigin.cc"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/0fcbcdb352e8cbfb1b1a41dc5d9b8c0e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/bd591849d8b5b68339cea15887c09bcd-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/3a279e62db6cde0243d76c4aefd2c2af-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/5725e8934c16132cf9b96850a39e1e01-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/6fb6b04129b51044fcab5f1d36514848-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/d8349655fc070b034f718bcfcece6ad3-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/52715d9e6c61724c8f2cfb256eaeb34c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/f9c9b15c002ae0b73fe91c6de2d53203-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/6192946715589cc2a4a5e8838f4f03b9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/4f07ac7b398e710f1cd38dab84d1ad31-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -75552,6 +75624,178 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/29/7bab68634cfd626d725c0e20a8fb4876-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1551025",
+        "type": "movie",
+        "title": "Guarding Stars",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=mFvtVPMa5ak",
+        "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+        "rating": 6.6,
+        "release_date": "2026-11-18",
+        "runtime": "109 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Leighton Meester",
+                "image": "https://image.tmdb.org/t/p/w185/6P8sa2eR2wpNkA1n1NVHREaeXPV.jpg"
+            },
+            {
+                "name": "Jared Padalecki",
+                "image": "https://image.tmdb.org/t/p/w185/hQaqkzNEHoAk9YtWlim6dEdIdbj.jpg"
+            },
+            {
+                "name": "Andie MacDowell",
+                "image": "https://image.tmdb.org/t/p/w185/akeheO4i3cR1HpSU8yu9HrLcsKm.jpg"
+            },
+            {
+                "name": "Noah LaLonde",
+                "image": "https://image.tmdb.org/t/p/w185/kFN2p5zW8kbsLaEOA4usN88lq86.jpg"
+            },
+            {
+                "name": "Shaun Johnston",
+                "image": "https://image.tmdb.org/t/p/w185/8QeE3VvD3Gin7xSkfc24iqcs716.jpg"
+            }
+        ],
+        "details": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/18/4dba94539f9e9b4d267262765260ca42-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/18/4dba94539f9e9b4d267262765260ca42-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_250060",
+        "type": "series",
+        "title": "The First Frost",
+        "release_year": 2025,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=5CXtkD4ezXI",
+        "poster": "https://image.tmdb.org/t/p/w500/ywkwBd65CMvC33DDVFOQqr4mrVQ.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/lO2CqipALTHkRblLIRDKgtMgwxX.jpg",
+        "rating": 8.0,
+        "release_date": "2025-02-18",
+        "runtime": "45 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Bai Jingting",
+                "image": "https://image.tmdb.org/t/p/w185/b3kmtLVQtgywB1QKWYHoNLsdqSO.jpg"
+            },
+            {
+                "name": "Zhang Ruonan",
+                "image": "https://image.tmdb.org/t/p/w185/7qFHUBL4qUusjOb4aCACYBKcb6C.jpg"
+            },
+            {
+                "name": "Edward Chen",
+                "image": "https://image.tmdb.org/t/p/w185/dOyZVinKyxAcyGFSYC8slGV7JtV.jpg"
+            },
+            {
+                "name": "Zhang Miaoyi",
+                "image": "https://image.tmdb.org/t/p/w185/bjXOIPJG7dIsFrBiPXMBcJPbMWN.jpg"
+            },
+            {
+                "name": "Zhai Xiaowen",
+                "image": "https://image.tmdb.org/t/p/w185/sX4Fhh35IZxJwultxPSilG8C8Ng.jpg"
+            }
+        ],
+        "details": "Wen Yifan, by chance, ends up living with her high school classmate Sang Yan, whom she once rejected. They keep their distance until Wen Yifan learns from Sang Yan that she sleepwalks, intertwining their lives once more.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/04/27/1050b27427077364736113e58ba51fa5-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/04/27/1050b27427077364736113e58ba51fa5-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_20762",
+        "type": "movie",
+        "title": "The Substitute",
+        "release_year": 1996,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=IpUI3NRsjk8",
+        "poster": "https://image.tmdb.org/t/p/w500/7vfzvhPMNauUXrVxVOPEfpOsful.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/uFdLjtlgCbEtkQfBiZQPLfVryr5.jpg",
+        "rating": 7.0,
+        "release_date": "1996-04-19",
+        "runtime": "114 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Action",
+            "Crime",
+            "Drama",
+            "Thriller"
+        ],
+        "cast": [
+            {
+                "name": "Tom Berenger",
+                "image": "https://image.tmdb.org/t/p/w185/8PSsSsFI1EpEvxifq8rPe3412iv.jpg"
+            },
+            {
+                "name": "Raymond Cruz",
+                "image": "https://image.tmdb.org/t/p/w185/ndhc53yEQeeFn01QoOxtPa6GroU.jpg"
+            },
+            {
+                "name": "Marc Anthony",
+                "image": "https://image.tmdb.org/t/p/w185/mOkqbV5iiusOLEOVPmepQcAGF8K.jpg"
+            },
+            {
+                "name": "William Forsythe",
+                "image": "https://image.tmdb.org/t/p/w185/g9lvl6Gz8Tbx4Uxd4FwFxJKpduY.jpg"
+            },
+            {
+                "name": "Luis Guzmán",
+                "image": "https://image.tmdb.org/t/p/w185/kSdxUckOJj9R5VKrLUnRy14YhNV.jpg"
+            }
+        ],
+        "details": "When an inner-city Miami schoolteacher gets her knee broken after standing up to the school's gang leader, her mercenary combat specialist boyfriend goes undercover as a substitute teacher to take down the punk. Soon he discovers a conspiracy of criminals at work, and must reassemble his team from his last jungle raid to stop them.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/24/c868f8ea69fb7c588ce69b4f6b4e9667-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/24/c868f8ea69fb7c588ce69b4f6b4e9667-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
