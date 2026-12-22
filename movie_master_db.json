@@ -75283,5 +75283,279 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1588626",
+        "type": "movie",
+        "title": "In a Holidaze",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
+        "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+        "rating": 6.0,
+        "release_date": "2026-12-02",
+        "runtime": "107 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Comedy",
+            "Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "Maddie Ziegler",
+                "image": "https://image.tmdb.org/t/p/w185/bc6hLOQHwJeH965IjwqvUuMC19Z.jpg"
+            },
+            {
+                "name": "Graham Phillips",
+                "image": "https://image.tmdb.org/t/p/w185/tDQQamh95HT4XcYJXyHzvT7QFE7.jpg"
+            },
+            {
+                "name": "Rob Lowe",
+                "image": "https://image.tmdb.org/t/p/w185/uY0u865QqHqT0YBtwdBXFfVI6Hr.jpg"
+            },
+            {
+                "name": "Elias Kacavas",
+                "image": "https://image.tmdb.org/t/p/w185/4KzuVpFgp1MOzRBdOAfyIYS4blE.jpg"
+            },
+            {
+                "name": "Patton Oswalt",
+                "image": "https://image.tmdb.org/t/p/w185/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
+            }
+        ],
+        "details": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/15/e73f3a090fecfd59f0884056b5d8c332-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/15/e73f3a090fecfd59f0884056b5d8c332-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/03/ef4325b1a392279ebe0f9528d69ae379-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/03/cf258ef934eccfa99e026c935c09a9ef-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/03/ede4cf4bae08042c39de29a678799deb-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/03/fd07ca468ed92818f403c6a4e1587bf3-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/03/9ae6dfb342e5f0a891091fae5bd6db23-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/03/6eb6d19213914f8df0a0940cf4523989-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_205963",
+        "type": "movie",
+        "title": "When The Cradle Falls",
+        "release_year": 1997,
+        "original_language": "en",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/2KAkKdwpvh4MZZbxRlZFoqRUwUB.jpg",
+        "backdrop": "",
+        "rating": 7.0,
+        "release_date": "1997-03-04",
+        "runtime": "90 min",
+        "categories": [
+            "Movies",
+            "English"
+        ],
+        "cast": [
+            {
+                "name": "Scott Reeves",
+                "image": "https://image.tmdb.org/t/p/w185/jqf0Y7wdvrwj6YG1EwJgQ3bvhDB.jpg"
+            },
+            {
+                "name": "Martha Byrne",
+                "image": ""
+            },
+            {
+                "name": "Cathy Lee Crosby",
+                "image": "https://image.tmdb.org/t/p/w185/ozj2seUSmZqYSHjajTCz9uUJ64s.jpg"
+            },
+            {
+                "name": "Karl Makinen",
+                "image": "https://image.tmdb.org/t/p/w185/ygsPhDLug9eHe6Yg5GmdZrfGrfi.jpg"
+            },
+            {
+                "name": "Brigitta Dau",
+                "image": "https://image.tmdb.org/t/p/w185/bkePGDeiEdR1FvsodQizwHH6TfV.jpg"
+            }
+        ],
+        "details": "An adoption service is kidnapping healthy white babies an adopting them to infertile couples for a price. Meanwhile Brian and Donna have a bouncing baby boy.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/30/b5be22731588c0ad3daaa69301efc8a2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/30/b5be22731588c0ad3daaa69301efc8a2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=RaELTrqEqp0_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=RaELTrqEqp0_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_233858",
+        "type": "series",
+        "title": "Way Back Home",
+        "release_year": 2023,
+        "original_language": "zh",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/vXVQXVaLrHdAmFu3CGgkrRUtiyC.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/lEc7gGMmF3rARhCkY9EgOnrHs9L.jpg",
+        "rating": 0.0,
+        "release_date": "2023-05-29",
+        "runtime": "48 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Yang Li-yin",
+                "image": "https://image.tmdb.org/t/p/w185/4gcAn8YOQSy5NKwgT1M0C6NE4xw.jpg"
+            },
+            {
+                "name": "Ricie Fun",
+                "image": "https://image.tmdb.org/t/p/w185/lw9SWSriQveILqh5ydolMxSiCmb.jpg"
+            },
+            {
+                "name": "Chen Wan-ting",
+                "image": "https://image.tmdb.org/t/p/w185/riSxeaDtdNExyiuehvHQ22DRxQe.jpg"
+            },
+            {
+                "name": "Yankee Yang",
+                "image": "https://image.tmdb.org/t/p/w185/v6RCP8jgumaJ2bgYAf0omgzIHSx.jpg"
+            },
+            {
+                "name": "Lan Wei-hua",
+                "image": "https://image.tmdb.org/t/p/w185/rqJjuV8DCxCoGkteinJECz4p6AK.jpg"
+            }
+        ],
+        "details": "Lin Chia Li grew up shuffling between her parent and grandparents as a child. Despite becoming an actress, Lin Chia Li felt lost and insecure until she found Buddhism. Chia Li learns that despite how uncertain you are in life, everything will be okay once you find that \"home\" that calls out for you.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/20/c1b374bb9414d417c5d85751d97156aa-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/20/c1b374bb9414d417c5d85751d97156aa-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=0blaowKpnP0_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=0blaowKpnP0_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_274660",
+        "type": "series",
+        "title": "The Melody of Love",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=AQUsvzrnrc4",
+        "poster": "https://image.tmdb.org/t/p/w500/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
+        "rating": 6.0,
+        "release_date": "2026-11-29",
+        "runtime": "45 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "Li Yitong",
+                "image": "https://image.tmdb.org/t/p/w185/diMg7nMikWo06tmNqecHCkUOaj5.jpg"
+            },
+            {
+                "name": "Chen Xinhai",
+                "image": "https://image.tmdb.org/t/p/w185/fbjmfk8yvO8zlrUtOLxg8MS6YLo.jpg"
+            }
+        ],
+        "details": "Yue Yangyang, a legendary musician in hiding, and Shao Yi, an undercover music spirit, find themselves unlikely allies on a quest to gather sacred music spirits. As they navigate rivalries and uncover secrets, their journey unveils the legendary melodies of the divine score.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/29/7bab68634cfd626d725c0e20a8fb4876-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/29/7bab68634cfd626d725c0e20a8fb4876-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
