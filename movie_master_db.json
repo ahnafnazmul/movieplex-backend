@@ -75801,5 +75801,119 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_238680",
+        "type": "series",
+        "title": "Moonlight Mystique",
+        "release_year": 2025,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=LqwOBAiYJTo",
+        "poster": "https://image.tmdb.org/t/p/w500/4tqNdo1e3dwxPUGGidcuT9IMfJ1.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/a6t5tRwdNh9MlYub0fr2HetALeh.jpg",
+        "rating": 8.1,
+        "release_date": "2025-01-07",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "Bai Lu",
+                "image": "https://image.tmdb.org/t/p/w185/25f4Rjwxu582cOeCpNzRJ17uW4z.jpg"
+            },
+            {
+                "name": "Ao Ruipeng",
+                "image": "https://image.tmdb.org/t/p/w185/gwjG6d2DdeQmVQujBThNGRQKTbd.jpg"
+            },
+            {
+                "name": "Dai Luwa",
+                "image": "https://image.tmdb.org/t/p/w185/4yJZSb5RAUprTdS2dW5TdiVAWp4.jpg"
+            },
+            {
+                "name": "Chang Huasen",
+                "image": "https://image.tmdb.org/t/p/w185/6F0qlEZS0xqgxU5lQlRqS2SiUYL.jpg"
+            },
+            {
+                "name": "Zhang Xin",
+                "image": "https://image.tmdb.org/t/p/w185/oeYVgeHcSp9nmeu2wsNNounmopq.jpg"
+            }
+        ],
+        "details": "Bai Shuo, the youngest daughter of the General's Mansion, aspires to cultivate immortality in order to repay a favor. On her journey to seek immortality, she accidentally rescues the great demon god Fan Yue. As the saying goes, healthy fights strengthen relationships, and they go from mutual manipulation to mutual affection as they fall in love with each other, navigating a love affair intertwined with sweetness and cruelty. Even though they face countless difficulties, their love is strong enough to overcome all limitations, allowing them to truly embrace each other.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/03/23/c50beb8c139c80a16ab5dbfef4d95e45-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/03/23/c50beb8c139c80a16ab5dbfef4d95e45-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_306609",
+        "type": "series",
+        "title": "Gunshot",
+        "release_year": 2026,
+        "original_language": "th",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/6Ws9fqoZ5vbPADd2mTCH0hHUJBx.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8vs3ydZY2Dnxdc8gwJtAau21aNR.jpg",
+        "rating": 8.0,
+        "release_date": "2026-11-23",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Mystery"
+        ],
+        "cast": [
+            {
+                "name": "Atthaphan Phunsawat",
+                "image": "https://image.tmdb.org/t/p/w185/fdU7UZN4fqNmkXwSAIuHMcw53uN.jpg"
+            },
+            {
+                "name": "Jumpol Adulkittiporn",
+                "image": "https://image.tmdb.org/t/p/w185/jQDQJp75UqKW5mMzXplWN2nWFJc.jpg"
+            },
+            {
+                "name": "Pawat Chittsawangdee",
+                "image": "https://image.tmdb.org/t/p/w185/8Pqv6IkWT2BALs6JyrqfZZbsqOk.jpg"
+            },
+            {
+                "name": "Anuchit Sapanpong",
+                "image": "https://image.tmdb.org/t/p/w185/5WGUzoXBRw7CijfoMXOcoErkbM6.jpg"
+            },
+            {
+                "name": "Wachirawit Ruangwiwat",
+                "image": "https://image.tmdb.org/t/p/w185/ixHHcj9ScyDQAyiiV6597YNL8nK.jpg"
+            }
+        ],
+        "details": "A young police officer investigating a murder case falls for a mysterious glass artist, unaware his new love might be the killer he's hunting down.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/24/43335ce2fb9e5b3975fa0dd9bc70310e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/24/43335ce2fb9e5b3975fa0dd9bc70310e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
