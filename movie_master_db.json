@@ -17749,7 +17749,8 @@
         "runtime": "15 min",
         "categories": [
             "Web Series",
-            "Hindi"
+            "Hindi",
+            "English"
         ],
         "cast": [
             {
@@ -17784,6 +17785,18 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2023/08/09/b81cbf6caa9eb40365450b9ef69b2279-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/28/3d643d90b08b8de6dbe30be72e7dfe80-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/28/3d643d90b08b8de6dbe30be72e7dfe80-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
@@ -76183,6 +76196,181 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2025/11/12/e0d62867035735f755c7fea3590330ae-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1137888",
+        "type": "movie",
+        "title": "The Man with the Bag",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+        "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+        "rating": 6.5,
+        "release_date": "2026-12-02",
+        "runtime": "114 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Family",
+            "Comedy",
+            "Action",
+            "Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "Alan Ritchson",
+                "image": "https://image.tmdb.org/t/p/w185/92YNEEpCyugkTzPprJwZpvVtvuK.jpg"
+            },
+            {
+                "name": "Arnold Schwarzenegger",
+                "image": "https://image.tmdb.org/t/p/w185/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
+            },
+            {
+                "name": "Awkwafina",
+                "image": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
+            },
+            {
+                "name": "Michael Cyril Creighton",
+                "image": "https://image.tmdb.org/t/p/w185/nQ5CDkwEpLoscUNKq2xbu0u1UvD.jpg"
+            },
+            {
+                "name": "Liza Koshy",
+                "image": "https://image.tmdb.org/t/p/w185/1Xs1DqpZTUCPyhHdjFhyFQaajg1.jpg"
+            }
+        ],
+        "details": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/a4c131acd5fd46986f425a52ed0d2d1d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/a4c131acd5fd46986f425a52ed0d2d1d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1355666",
+        "type": "movie",
+        "title": "Love Untangled",
+        "release_year": 2025,
+        "original_language": "ko",
+        "video_trailer": "https://www.youtube.com/watch?v=0HwDE0HXbqc",
+        "poster": "https://image.tmdb.org/t/p/w500/e7jStO2xfBUAUK37LbINHd1qtgy.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/oBcvmHD7lbaX8RZ7NXvO05fIJef.jpg",
+        "rating": 8.2,
+        "release_date": "2025-08-28",
+        "runtime": "119 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Drama",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Shin Eun-soo",
+                "image": "https://image.tmdb.org/t/p/w185/nZdf2sjN1RL8cr153zgc04SL5Ma.jpg"
+            },
+            {
+                "name": "Gong Myoung",
+                "image": "https://image.tmdb.org/t/p/w185/qQywU84ALKHmXSVu85F4BuvOq36.jpg"
+            },
+            {
+                "name": "Cha Woo-min",
+                "image": "https://image.tmdb.org/t/p/w185/z8Lz0Opnl4i7Aj8b7jC4qYP01xJ.jpg"
+            },
+            {
+                "name": "Youn Sang-hyun",
+                "image": "https://image.tmdb.org/t/p/w185/imIEHfalj7qKKkHHR2ktmOsZtcn.jpg"
+            },
+            {
+                "name": "Kang Mi-na",
+                "image": "https://image.tmdb.org/t/p/w185/sIGBlUCXt8pBqZhjesm4PKthEIn.jpg"
+            }
+        ],
+        "details": "A lovestruck teen plans to win the school heartthrob by going from curly to straight hair — until a new transfer student changes everything.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/08/29/ff1eb3517c1312afc508aeb32ff356bc-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/08/29/ff1eb3517c1312afc508aeb32ff356bc-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1241634",
+        "type": "movie",
+        "title": "Saiyaara",
+        "release_year": 2025,
+        "original_language": "hi",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/hQBIsi3ZfBYEayMc3GhcEmJVkss.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mguy0nefEUY7NKruffpLO3Stj3d.jpg",
+        "rating": 6.3,
+        "release_date": "2025-07-18",
+        "runtime": "150 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Drama",
+            "Music"
+        ],
+        "cast": [
+            {
+                "name": "Ahaan Panday",
+                "image": "https://image.tmdb.org/t/p/w185/52awRTNKMuB3oH93j8LZVoQILJ1.jpg"
+            },
+            {
+                "name": "Aneet Padda",
+                "image": "https://image.tmdb.org/t/p/w185/9YP19WwvZ6DkFwbCyfydUbh7TSt.jpg"
+            },
+            {
+                "name": "Alam Khan",
+                "image": "https://image.tmdb.org/t/p/w185/qI9VLzGq4DDCjTdBLQI2bBM9la3.jpg"
+            },
+            {
+                "name": "Rajesh Kumar",
+                "image": "https://image.tmdb.org/t/p/w185/vat8qbqIeumutuToGX0VrtA06M6.jpg"
+            },
+            {
+                "name": "Geeta Agrawal Sharma",
+                "image": "https://image.tmdb.org/t/p/w185/5Jrwb9zWG2Hjmf8PQLuDmCKnMHG.jpg"
+            }
+        ],
+        "details": "Two artistic souls find harmony through music despite their contrasting worlds. As feelings deepen, age and circumstances challenge their undeniable bond.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/06/24/7bbcafb9ff3c0ed2e091b4b886a0eddc-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/06/24/7bbcafb9ff3c0ed2e091b4b886a0eddc-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
