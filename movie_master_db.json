@@ -76376,5 +76376,147 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_310209",
+        "type": "series",
+        "title": "Nine to Six",
+        "release_year": 2026,
+        "original_language": "ko",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+        "rating": 4.9,
+        "release_date": "2026-11-25",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Park Min-young",
+                "image": "https://image.tmdb.org/t/p/w185/5Op0Gx0DULFLHtGdWVdqnYdwkAS.jpg"
+            },
+            {
+                "name": "Yook Sung-jae",
+                "image": "https://image.tmdb.org/t/p/w185/shxDGBPUpygNxqXsEBZwUcMExNc.jpg"
+            },
+            {
+                "name": "Go Soo",
+                "image": "https://image.tmdb.org/t/p/w185/77209yRtUHOEk3ILJY1rG3X3VUj.jpg"
+            },
+            {
+                "name": "Joo Hyun-young",
+                "image": "https://image.tmdb.org/t/p/w185/mOI26FtPFBfFn49MikjfaY4a3NU.jpg"
+            },
+            {
+                "name": "Kim Mi-kyung",
+                "image": "https://image.tmdb.org/t/p/w185/bJLkarteB2O0duu5ABvM5QFRuax.jpg"
+            }
+        ],
+        "details": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/04c086a2ea727bb2784ad4c4efc64676-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/04c086a2ea727bb2784ad4c4efc64676-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_336472",
+        "type": "series",
+        "title": "IDOL'S TABLE",
+        "release_year": 2026,
+        "original_language": "ko",
+        "video_trailer": "https://www.youtube.com/watch?v=gkN3ClJ1W-0",
+        "poster": "https://image.tmdb.org/t/p/w500/fhm89sEMV0LeUYboYo8HYnruquJ.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ztzXrZ7bQAgT6q6MIavZ7Oacb2A.jpg",
+        "rating": 0.0,
+        "release_date": "2026-10-06",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Reality",
+            "Talk"
+        ],
+        "cast": [
+            {
+                "name": "Kim Poong",
+                "image": "https://image.tmdb.org/t/p/w185/5ZkcGu2803bwTai12uOduo80Tqn.jpg"
+            },
+            {
+                "name": "Lee Eun-ji",
+                "image": "https://image.tmdb.org/t/p/w185/l5y54oFkJ43u2LvTdEnKSVadqNR.jpg"
+            }
+        ],
+        "details": "Top global idols come together to share their tastes through 'food'! From their favorite K-FOOD and their own special recipes to food TMI from around the world",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/26/14b8262c9cb8f3b012e55c2db2a62944-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/26/14b8262c9cb8f3b012e55c2db2a62944-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_344510",
+        "type": "series",
+        "title": "Million Dollar Secret: Mexico",
+        "release_year": 2026,
+        "original_language": "es",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+        "rating": 7.0,
+        "release_date": "2026-12-18",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Reality"
+        ],
+        "cast": [
+            {
+                "name": "Adela Micha",
+                "image": ""
+            }
+        ],
+        "details": "In this fierce competition series, 12 guests must find the secret millionaire hiding among them and avoid elimination to keep the money and win the game.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/8b9f04295002953e624e1e584c0af785-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/8b9f04295002953e624e1e584c0af785-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
