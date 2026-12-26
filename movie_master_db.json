@@ -77133,5 +77133,154 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_434670",
+        "type": "movie",
+        "title": "Gambling For Head",
+        "release_year": 1975,
+        "original_language": "zh",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/k7KCKCcD4EDJ2gfT6NfFQmmdouE.jpg",
+        "backdrop": "",
+        "rating": 7.0,
+        "release_date": "1975-01-12",
+        "runtime": "86 min",
+        "categories": [
+            "Movies",
+            "English"
+        ],
+        "cast": [
+            {
+                "name": "Shing Fui-On",
+                "image": "https://image.tmdb.org/t/p/w185/vuTGSPZWhmUZLDANeswGjZIduA3.jpg"
+            },
+            {
+                "name": "Bruce Leung Siu-lung",
+                "image": "https://image.tmdb.org/t/p/w185/cnedCzQ3mWJxLW2OLIBnYQgfWa6.jpg"
+            },
+            {
+                "name": "James Nam Seok-Hoon",
+                "image": "https://image.tmdb.org/t/p/w185/snqNR1GBwCy1DtLhvQWBPnyx1P9.jpg"
+            }
+        ],
+        "details": "When his brother-in-law loses his head in a gambling den, kung fu master James Nam sets out on a one-man vengeance trail on the villains who pushed his brother to the limits and resulted in his horrific death. Non-stop foot-to-face action kung fu the way you like it!",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/25/d2e76991c56a98d63b3221a8a66f73ed-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/25/d2e76991c56a98d63b3221a8a66f73ed-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=2B7vVaJ7Muo_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=2B7vVaJ7Muo_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_316197",
+        "type": "series",
+        "title": "Dive into You",
+        "release_year": 2026,
+        "original_language": "ko",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/6OAuQOGqjYY1JXbkTlWz4Mm2Kmi.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/jseW3HucgNjN2CwJa3MiOlF4xMO.jpg",
+        "rating": 6.8,
+        "release_date": "2026-09-26",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Comedy",
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "Bona",
+                "image": "https://image.tmdb.org/t/p/w185/zXVHkg4CxGjDGK6N4SIwZERmbhc.jpg"
+            },
+            {
+                "name": "Park Seo-ham",
+                "image": "https://image.tmdb.org/t/p/w185/vndtKSldmy4keg1NQx3wU0kqP2m.jpg"
+            },
+            {
+                "name": "Jang Se-hyuk",
+                "image": "https://image.tmdb.org/t/p/w185/ykRH93PNSuX3GxaxO3QuyCEdQqW.jpg"
+            },
+            {
+                "name": "Moon Seung-you",
+                "image": "https://image.tmdb.org/t/p/w185/iakMVmUvYtUq4iaqe5BmQSS02h5.jpg"
+            }
+        ],
+        "details": "An actress and her twin brother slip through time – and swap bodies – to save their friend's life.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/09/26/14301504b0321d8f3c754e018a29deeb-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/09/26/14301504b0321d8f3c754e018a29deeb-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/19434442e3ff4d4a83863eb909f73565-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/abdfb1fc3fec11e4fd405011da45e37a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/c30c5435409723a6990219ff3c960fd5-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/a35ad0d66f88616a35adfa376949c02f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/74484b222106f3b352972cce8ec47f26-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/19/3fc2f5f44c0462c68d6235b805e56ba8-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
