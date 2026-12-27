@@ -77282,5 +77282,228 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_270596",
+        "type": "series",
+        "title": "The Murder of JonBenét Ramsey",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
+        "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+        "rating": 7.2,
+        "release_date": "2026-12-10",
+        "runtime": "55 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Crime"
+        ],
+        "cast": [
+            {
+                "name": "Melissa McCarthy",
+                "image": "https://image.tmdb.org/t/p/w185/9kStujG6IlbG5QOMSU8x8WYXgFa.jpg"
+            },
+            {
+                "name": "Clive Owen",
+                "image": "https://image.tmdb.org/t/p/w185/xlWpuLgwxMnZEVgV9OID1TkUNtP.jpg"
+            },
+            {
+                "name": "Emily Mitchell",
+                "image": "https://image.tmdb.org/t/p/w185/ehxuJhPwCo0M84SdD6k6cYsKFfs.jpg"
+            },
+            {
+                "name": "Garrett Hedlund",
+                "image": "https://image.tmdb.org/t/p/w185/9zec61HuFJgiUEzPSt0NfPIj0Xv.jpg"
+            },
+            {
+                "name": "Alison Pill",
+                "image": "https://image.tmdb.org/t/p/w185/qQm7UR0G8Kcxn7SKTNl6fdSfcTm.jpg"
+            }
+        ],
+        "details": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/10/28435eb5c6539888510595bdf682db3a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/10/28435eb5c6539888510595bdf682db3a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_204160",
+        "type": "series",
+        "title": "Love Never Fails",
+        "release_year": 2025,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=L15YVIbBOqo",
+        "poster": "https://image.tmdb.org/t/p/w500/d5NuazyT2UPHBc02B7yIKL0Ll9z.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2y9fX1aNPbFc4670k7LwvKkfBmx.jpg",
+        "rating": 8.3,
+        "release_date": "2025-04-28",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Liu Xueyi",
+                "image": "https://image.tmdb.org/t/p/w185/zJG3K9Ey4EJp9p2wu88UchkgRG0.jpg"
+            },
+            {
+                "name": "Hu Yixuan",
+                "image": "https://image.tmdb.org/t/p/w185/vOa4szQkowRT34eNPvjwwJKqBAN.jpg"
+            },
+            {
+                "name": "Ao Ruipeng",
+                "image": "https://image.tmdb.org/t/p/w185/gwjG6d2DdeQmVQujBThNGRQKTbd.jpg"
+            },
+            {
+                "name": "Xu Xiaonuo",
+                "image": "https://image.tmdb.org/t/p/w185/e8lcoFbUXXAULYglKha2mJePeGy.jpg"
+            },
+            {
+                "name": "Yang Lin",
+                "image": "https://image.tmdb.org/t/p/w185/ldvuEZQi8mqliT8FytdItcHV6DP.jpg"
+            }
+        ],
+        "details": "High deity Jin Xiu sets out to help the camellia spirit Hong Ning achieve immortality, but their journey forges a bond that spans a thousand years—until, in a twist of fate, Hong Ning leads Jin Xiu to embrace life as a mortal.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/08/05/6d64637dc2ed47d3bf71db8fffa33d47-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/08/05/6d64637dc2ed47d3bf71db8fffa33d47-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1618945",
+        "type": "movie",
+        "title": "Yoh! Bestie",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=e_IRbQfzgqM",
+        "poster": "https://image.tmdb.org/t/p/w500/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1EVHnzF3gescyQZSqwbx5LfQ1EN.jpg",
+        "rating": 6.2,
+        "release_date": "2026-02-06",
+        "runtime": "95 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Katlego Lebogang",
+                "image": "https://image.tmdb.org/t/p/w185/cJicdJkF1FSS29iGjSsDdUmy00j.jpg"
+            },
+            {
+                "name": "Didie Makobane",
+                "image": "https://image.tmdb.org/t/p/w185/dVSmEg1VD5TPt82zkglgdz7Azh3.jpg"
+            },
+            {
+                "name": "Kagiso Modupe",
+                "image": ""
+            },
+            {
+                "name": "Fikile Mthwalo",
+                "image": "https://image.tmdb.org/t/p/w185/4kSpy9jfl5ATFIfEAtohdW56cB2.jpg"
+            },
+            {
+                "name": "Siya Sepotekele",
+                "image": "https://image.tmdb.org/t/p/w185/1BvFMYhNXsDLMny3ikMLy0rJIvg.jpg"
+            }
+        ],
+        "details": "Thando is perpetually unlucky in love, but when her bestie returns from his travels with a fiancée in tow, she's forced to face a new emotion — jealousy.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/21/68aa32542c4f0ef7a90267deb6ecbd40-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/21/68aa32542c4f0ef7a90267deb6ecbd40-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=0Y6xLEIwzbM_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=0Y6xLEIwzbM_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_236956",
+        "type": "series",
+        "title": "Love In The Big City",
+        "release_year": 2024,
+        "original_language": "ko",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/yvcZz6J1VyFqg8cboktxZDGdOsI.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/jApq3WfRvpbUtxsSlHyCANSg5c6.jpg",
+        "rating": 8.7,
+        "release_date": "2024-10-21",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Family"
+        ],
+        "cast": [
+            {
+                "name": "Nam Yoon-su",
+                "image": "https://image.tmdb.org/t/p/w185/lPOTG0iwINk1N1w7N0Xv2ndKqm0.jpg"
+            }
+        ],
+        "details": "A young gay man and his spirited roommate help each other navigate love, mortality and sexuality in the bustling city of Seoul.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/08/28/f43d6669545ed5d4c686ada00b79eadd-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/08/28/f43d6669545ed5d4c686ada00b79eadd-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
