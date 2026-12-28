@@ -77511,5 +77511,383 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_215528",
+        "type": "series",
+        "title": "Neuromancer",
+        "release_year": 2027,
+        "original_language": "en",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
+        "rating": 0.0,
+        "release_date": "2027-01-21",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Sci-Fi & Fantasy",
+            "Mystery"
+        ],
+        "cast": [
+            {
+                "name": "Callum Turner",
+                "image": "https://image.tmdb.org/t/p/w185/b9Sz10HU71SQ5wrx7CfWPKQ4vDJ.jpg"
+            },
+            {
+                "name": "Briana Middleton",
+                "image": "https://image.tmdb.org/t/p/w185/jS395rX8tflaoehWqmHO6UiKUbK.jpg"
+            },
+            {
+                "name": "Mark Strong",
+                "image": "https://image.tmdb.org/t/p/w185/3cNmatYsoifytg7TfQhI1EHow3v.jpg"
+            },
+            {
+                "name": "Peter Sarsgaard",
+                "image": "https://image.tmdb.org/t/p/w185/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
+            },
+            {
+                "name": "Clémence Poésy",
+                "image": "https://image.tmdb.org/t/p/w185/slWxRBAGLGmk4c2lLKYH7EfSXZ2.jpg"
+            }
+        ],
+        "details": "A disgraced superhacker and a razorgirl assassin are recruited for a high-stakes heist targeting a powerful corporate dynasty with untold wealth...and secrets they'd kill to protect.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/26/263d74fcc1fd4c51c69abeb43b2df4ee-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/07/26/263d74fcc1fd4c51c69abeb43b2df4ee-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1063877",
+        "type": "movie",
+        "title": "Don't Move",
+        "release_year": 2024,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=q0GpvLLMVQ4",
+        "poster": "https://image.tmdb.org/t/p/w500/cRDJxdnRb7ikKd6fVJTrGeaL34v.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6Rjsm5khNaYa4Gnw4iHnGX2E34T.jpg",
+        "rating": 6.3,
+        "release_date": "2024-10-24",
+        "runtime": "92 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Horror",
+            "Thriller"
+        ],
+        "cast": [
+            {
+                "name": "Kelsey Asbille",
+                "image": "https://image.tmdb.org/t/p/w185/zOr1U00vGsPMsieAJIFyYVUw8wa.jpg"
+            },
+            {
+                "name": "Finn Wittrock",
+                "image": "https://image.tmdb.org/t/p/w185/gwGMGTmli0uBF7eAhhXePWhYNFJ.jpg"
+            },
+            {
+                "name": "Moray Treadwell",
+                "image": "https://image.tmdb.org/t/p/w185/hmaqML3iwGouEACUzjWDBJN6Sdz.jpg"
+            },
+            {
+                "name": "Daniel Francis",
+                "image": "https://image.tmdb.org/t/p/w185/ltLYFcQHcaS5wdxX085Lhn0vX5v.jpg"
+            },
+            {
+                "name": "Denis Kostadinov",
+                "image": "https://image.tmdb.org/t/p/w185/v6hhJWRVK83IVUcNTb7cVST7LbX.jpg"
+            }
+        ],
+        "details": "A grieving woman in a secluded forest encounters a killer who injects her with a paralytic drug. As her body shuts down, her fight for survival begins.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/08/21/0cfca13e16dbd27c5b42ad1d38224791-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/08/21/0cfca13e16dbd27c5b42ad1d38224791-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/8a1bc263dd722bddf645df4b97b7ca7f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/ee5cd1b31caf7eb155f4e06b122d7b68-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/064e4ad4c2fc465ed8363388fea0f6b8-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/5836c70cf77077bc12d5e97f34b81ec5-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/073d481972d0c5cff228a57a661ff030-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/410e7281da735fda81f7eec1e19366d2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/6f8a7371d5deac19b9181825826ed134-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/430383eecb8ca019432411fe3f429c34-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_276257",
+        "type": "series",
+        "title": "Secret Relationships",
+        "release_year": 2025,
+        "original_language": "ko",
+        "video_trailer": "https://www.youtube.com/watch?v=veHjwHFzQK8",
+        "poster": "https://image.tmdb.org/t/p/w500/IQDPoMU2U1gBEtQ7Dpp35Y6IaK.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/moJ8lgBeDMWHgDrPSmOvEH72HnA.jpg",
+        "rating": 7.8,
+        "release_date": "2025-02-26",
+        "runtime": "35 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Kim Jun-seo",
+                "image": "https://image.tmdb.org/t/p/w185/rcZnR1aYNtsTcerkU3G1hs9rZMB.jpg"
+            },
+            {
+                "name": "Cha Sun-hyung",
+                "image": "https://image.tmdb.org/t/p/w185/pxBmZDOPBIa6vhrFE661Rl8vo86.jpg"
+            },
+            {
+                "name": "Kim Ho-young",
+                "image": "https://image.tmdb.org/t/p/w185/uhB4KMSTR9Zs9TWoNOuGwyF9MQo.jpg"
+            },
+            {
+                "name": "Cha Jung-woo",
+                "image": "https://image.tmdb.org/t/p/w185/8Gn3bOaIZ7NfDlp5wX8jo9WXPNn.jpg"
+            },
+            {
+                "name": "Lee Hwi-seo",
+                "image": "https://image.tmdb.org/t/p/w185/9Ebtq6LVULOQK4flaFc7IdCn6e7.jpg"
+            }
+        ],
+        "details": "Trapped in an escalating love square, a salaryman must navigate his tumultuous feelings for a colleague, a former tutor, and an heir.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/03/07/345f904e944f747526c4cdd5a8d29dec-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/03/07/345f904e944f747526c4cdd5a8d29dec-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_279136",
+        "type": "series",
+        "title": "Love Between Lines",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=fhkPe20q800",
+        "poster": "https://image.tmdb.org/t/p/w500/3jlaQYWWZgmLQMIsQ7uZid99Mlo.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/voXmpCHYbScGXD8NBUYzE3nJl4J.jpg",
+        "rating": 8.6,
+        "release_date": "2026-01-09",
+        "runtime": "43 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Mystery"
+        ],
+        "cast": [
+            {
+                "name": "Chen Xingxu",
+                "image": "https://image.tmdb.org/t/p/w185/coASvXYBdg4xTrW7W46ZQmfkwxk.jpg"
+            },
+            {
+                "name": "Lu Yuxiao",
+                "image": "https://image.tmdb.org/t/p/w185/eBJiOAiqCpWBaLv2PzbcgTNGnVq.jpg"
+            }
+        ],
+        "details": "Xiao Zhiyu and Hu Xiu are brought together by a Republic of China-themed murder mystery game. In the scripted NPC game filled with falling snow and spies in the shadows, the two ignite a fateful spark. An unexpected reunion in the real world reveals the mystery of each other's identities. The two shuttle between the misaligned time-spaces of reality and the script, and finally achieve two-way growth in the cross-dimensional bond, completing the transformation of love and self.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/01/26/714b22c220a1e71444ada9ab6cc5e950-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/01/26/714b22c220a1e71444ada9ab6cc5e950-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_319800",
+        "type": "series",
+        "title": "NCIS: New York",
+        "release_year": 2026,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=VoAmd9Wpb-I",
+        "poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+        "rating": 6.7,
+        "release_date": "2026-10-06",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Crime",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "LL Cool J",
+                "image": "https://image.tmdb.org/t/p/w185/dpOHjasRJz7rk9CVutd6L9WnWTc.jpg"
+            },
+            {
+                "name": "Scott Caan",
+                "image": "https://image.tmdb.org/t/p/w185/67V8YrMglGzvuTOZGpqygDhNK1z.jpg"
+            },
+            {
+                "name": "Jennifer Beals",
+                "image": "https://image.tmdb.org/t/p/w185/tu1CjyjoUoV7rGPyvwvH9b0MlbW.jpg"
+            },
+            {
+                "name": "Jacqueline Byers",
+                "image": "https://image.tmdb.org/t/p/w185/vgj4zlU5sqJ1EzRgUP3ikRwK4lW.jpg"
+            },
+            {
+                "name": "Devin Druid",
+                "image": "https://image.tmdb.org/t/p/w185/nX5sYqPUNEpLTy2N3ndzKlCwnlD.jpg"
+            }
+        ],
+        "details": "Special Agent Sam Hanna returns to his hometown of New York City to the NCIS field office and partners with a roguish agent, Nick Schaeffer, to help lead a new team as they are tasked with high-stakes missions to defend one of the most vital cities and ports in the world.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/08/19/b217c44bf7b9113912d77f77169b3e10-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/08/19/b217c44bf7b9113912d77f77169b3e10-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_262932",
+        "type": "series",
+        "title": "Generation to Generation",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=eNDiujPQtZg",
+        "poster": "https://image.tmdb.org/t/p/w500/gKaa3F5dvrkRTq0h94SipCLGK5m.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6640A10Z0aysTCroNQQPK8ZB4FH.jpg",
+        "rating": 7.1,
+        "release_date": "2026-02-22",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Action & Adventure",
+            "Mystery"
+        ],
+        "cast": [
+            {
+                "name": "Zhou Yiran",
+                "image": "https://image.tmdb.org/t/p/w185/d5WedtnsF7FtB3wWHkiylTzihy9.jpg"
+            },
+            {
+                "name": "Bao Shangen",
+                "image": "https://image.tmdb.org/t/p/w185/4EmadxCfiuHECrfuTh7PX2FX599.jpg"
+            },
+            {
+                "name": "Yu Jiacheng",
+                "image": "https://image.tmdb.org/t/p/w185/dnlMmxAIAQril3kvR3e5uYRzk3y.jpg"
+            },
+            {
+                "name": "April Fan",
+                "image": "https://image.tmdb.org/t/p/w185/aOlMEt50lOXZva121XHc1Uy9qfm.jpg"
+            },
+            {
+                "name": "Bian Tianyang",
+                "image": "https://image.tmdb.org/t/p/w185/b8bEIxMaNuc3H0XwESSMiSmgvrC.jpg"
+            }
+        ],
+        "details": "In the volatile world of martial arts, the cunning young master Mu Qingyan meets the easygoing heroine Cai Zhao, sparking an intense and complex romance. Together, they confront hidden truths and rivalries within the martial world, navigating twists, betrayals, and strategic battles. Their journey paints a vibrant portrait of loyalty, love, and the fierce spirit of heroism.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/01/11d96e8dcadd53c66e387e7397e604ae-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/01/11d96e8dcadd53c66e387e7397e604ae-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
