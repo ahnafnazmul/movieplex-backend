@@ -77946,5 +77946,117 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_285887",
+        "type": "series",
+        "title": "Bloodaxe",
+        "release_year": 2027,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=I2jOaPqMZkg",
+        "poster": "https://image.tmdb.org/t/p/w500/UWmlJdJ32eOr1eNx05qbXznlMd.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/sbnnmS60oFEI9PlEfydc9I89HON.jpg",
+        "rating": 0.0,
+        "release_date": "2027-01-20",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Xavier Molyneux",
+                "image": "https://image.tmdb.org/t/p/w185/gvvez6XoyJF2NXynLn50nLBF1z0.jpg"
+            },
+            {
+                "name": "Jessica Madsen",
+                "image": "https://image.tmdb.org/t/p/w185/6dVwWe0bDFvmsBGOdPQwTf6qqTz.jpg"
+            },
+            {
+                "name": "Karlis Arnolds Avots",
+                "image": "https://image.tmdb.org/t/p/w185/wGPkgIvlBxFs83TaQ9SDifhWlY9.jpg"
+            },
+            {
+                "name": "Rod Hallett",
+                "image": "https://image.tmdb.org/t/p/w185/fkT2upFfvsJwacodbtDf0BX4chs.jpg"
+            },
+            {
+                "name": "Alina Tomnikov",
+                "image": "https://image.tmdb.org/t/p/w185/pwJEGL0MlbyKkU7w0S7jquhOfBu.jpg"
+            }
+        ],
+        "details": "In 927 AD, Norway's ailing King Harald Fairhair must name a successor, and his sons go to war. Erik Bloodaxe, the ruthless heir sworn to the pagan ways, faces his brother Haakon, raised Christian in England and returning with a fleet at his back. With his wife Gunnhild beside him, Erik fights to hold a fracturing kingdom.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/25/c631ad4ed96fa6381b7ec53bc6be4404-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/25/c631ad4ed96fa6381b7ec53bc6be4404-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_1457",
+        "type": "series",
+        "title": "Pride and Prejudice",
+        "release_year": 1995,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=NZKmzkdXPoo",
+        "poster": "https://image.tmdb.org/t/p/w500/rlqOyCEaZuKoYTI1vhZ0kVyCTV7.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6d1yCaiI7AexmtGX2vORqEbZ0oV.jpg",
+        "rating": 8.2,
+        "release_date": "1995-09-24",
+        "runtime": "55 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Jennifer Ehle",
+                "image": "https://image.tmdb.org/t/p/w185/kMddVKineLFpxsUoGrb3E6edkOv.jpg"
+            },
+            {
+                "name": "Colin Firth",
+                "image": "https://image.tmdb.org/t/p/w185/z6wxnkqSTnzO1tcBui0ss7ehdm9.jpg"
+            },
+            {
+                "name": "Susannah Harker",
+                "image": "https://image.tmdb.org/t/p/w185/sziHJAwXPuhG5Qaz87VymM4uEiH.jpg"
+            },
+            {
+                "name": "Crispin Bonham-Carter",
+                "image": "https://image.tmdb.org/t/p/w185/tcASMMBVO4OcD5mFqerrf5M6kKl.jpg"
+            },
+            {
+                "name": "Benjamin Whitrow",
+                "image": "https://image.tmdb.org/t/p/w185/etHniAfcrMBSlLW7s8xWxcCFtuY.jpg"
+            }
+        ],
+        "details": "Set in England in the early 19th century, Pride and Prejudice tells the story of Mr and Mrs Bennet's five unmarried daughters after the rich and eligible Mr Bingley and his status-conscious friend, Mr Darcy, have moved into their neighbourhood. While Bingley takes an immediate liking to the eldest Bennet daughter, Jane, Darcy has difficulty adapting to local society and repeatedly clashes with the second-eldest Bennet daughter, Elizabeth.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/48168f9b07aee75343e4a39145079e44-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/25/48168f9b07aee75343e4a39145079e44-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
