@@ -78058,5 +78058,315 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_344407",
+        "type": "series",
+        "title": "Agaskar",
+        "release_year": 2026,
+        "original_language": "id",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/htGorWLLwVPwtQtPDQK22padI25.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2xknWuBZbazSCpfwKASH1ebg3xX.jpg",
+        "rating": 0.0,
+        "release_date": "2026-12-17",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Action & Adventure"
+        ],
+        "cast": [
+            {
+                "name": "Jeremie Moeremans",
+                "image": "https://image.tmdb.org/t/p/w185/8IdntexGeD25nclemFTbEwjN1D0.jpg"
+            },
+            {
+                "name": "Vonny Felicia",
+                "image": "https://image.tmdb.org/t/p/w185/fh8uk9C2n379qTsnbdetlKJupMv.jpg"
+            },
+            {
+                "name": "Fahad Haydra",
+                "image": "https://image.tmdb.org/t/p/w185/hidDlI0tJrB1smXMgcJpNUoN1cl.jpg"
+            },
+            {
+                "name": "Shania Gracia",
+                "image": "https://image.tmdb.org/t/p/w185/6XVLefOIWfkqcoqzg8Y3x3fdMR9.jpg"
+            },
+            {
+                "name": "Marsha Lenathea",
+                "image": "https://image.tmdb.org/t/p/w185/raWrjTsQ95NMKeoUb0lR05F7WRH.jpg"
+            }
+        ],
+        "details": "The story revolves around the rivalry between two motorcycle gangs: Wolviper, led by Agaskar, and Walerus, led by Wave. Their rivalry is fierce—it’s not just about survival and power, but it takes a turn for the worse when Agaskar is set up on a blind date with Arazey, Wave’s girlfriend.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/17fd6aca5b22a55be799449e69d46804-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/17fd6aca5b22a55be799449e69d46804-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/77e08a71a75351890ad603543be289a0-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/1c6ce01624c4b1a90e6291a867d32a8c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/2c3d69896377533a67d2c5f0bc09b91c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/a3a976f0c471e47e161eed0fb0d51393-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/fbafa34a56d7b3867037359f005be7de-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/d24ddcf162f4e4fadf1b91c69b9c666d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_252321",
+        "type": "series",
+        "title": "Flying Up Without Disturb",
+        "release_year": 2025,
+        "original_language": "zh",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/g3HeLJY0I33qi9Z0bSbkWKgcj6Q.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/yNDMAmliC4BLNSCVDWKSOjtqsic.jpg",
+        "rating": 0.0,
+        "release_date": "2025-11-15",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Li Hongyi",
+                "image": "https://image.tmdb.org/t/p/w185/wVz4aIGMONhqjzADzKfBcCMPpFy.jpg"
+            },
+            {
+                "name": "Lu Tingyu",
+                "image": "https://image.tmdb.org/t/p/w185/2r3Nv2MwLlDPkJdqfVqhmNcLBvW.jpg"
+            },
+            {
+                "name": "Zhang Zhihao",
+                "image": "https://image.tmdb.org/t/p/w185/e7sKDTvsg6pyMeVxwr95fLJ8kq3.jpg"
+            },
+            {
+                "name": "Fan Xiaodong",
+                "image": "https://image.tmdb.org/t/p/w185/rbGiytw6tdV0fMylNQeQvLnknRO.jpg"
+            },
+            {
+                "name": "Wu Zhehan",
+                "image": "https://image.tmdb.org/t/p/w185/6g0t3qENSFl0S6WgkL1pqZdoMfz.jpg"
+            }
+        ],
+        "details": "Kong Hou, a neglected princess from the mortal world, accidentally enters the realm of cultivation. Determined to grow stronger, she sets out on a journey and meets Huan Zong, a frail but determined young man. As they fight side by side and overcome countless trials, their partnership blossoms into a deep and heartfelt bond.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/11/17/0ab5a50696d28251818e9e584f74f396-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/11/17/0ab5a50696d28251818e9e584f74f396-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_233219",
+        "type": "series",
+        "title": "ONE: High School Heroes",
+        "release_year": 2025,
+        "original_language": "ko",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/uWK4QcYrLGITRNDvhLelm66j4Er.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6Ohfk6UG6BstEQbwqJ0JHSjHl3O.jpg",
+        "rating": 8.1,
+        "release_date": "2025-05-30",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Action & Adventure",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Lee Jung-ha",
+                "image": "https://image.tmdb.org/t/p/w185/pCUlAO603SXqfvpp5cOCccNFsgL.jpg"
+            },
+            {
+                "name": "Kim Do-wan",
+                "image": "https://image.tmdb.org/t/p/w185/p9RDV2mcjgH7J6M2qT9NaTSQPYs.jpg"
+            },
+            {
+                "name": "Kim Sang-ho",
+                "image": "https://image.tmdb.org/t/p/w185/zV7FlWdIfnl9UxqW5Bw8W77YjiU.jpg"
+            },
+            {
+                "name": "Kim Joo-ryoung",
+                "image": "https://image.tmdb.org/t/p/w185/cX9AefszYLxAKbPlrIRRCABY87b.jpg"
+            },
+            {
+                "name": "Shin Jun-seop",
+                "image": "https://image.tmdb.org/t/p/w185/jitXiUMKwexUYYbtRPOn4vgGWMA.jpg"
+            }
+        ],
+        "details": "A former model student, pushed by domestic abuse and bullying, joins a group that stands up to school violence and defends its victims.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/12/12/fc514a284ee6b5113edd22dd32a3d4f8-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/12/12/fc514a284ee6b5113edd22dd32a3d4f8-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1322273",
+        "type": "movie",
+        "title": "Aakasamlo Oka Tara",
+        "release_year": 2026,
+        "original_language": "te",
+        "video_trailer": "https://www.youtube.com/watch?v=qeKB7vEpcM8",
+        "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+        "rating": 8.2,
+        "release_date": "2026-11-20",
+        "runtime": "159 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Drama",
+            "Romance"
+        ],
+        "cast": [
+            {
+                "name": "Dulquer Salmaan",
+                "image": "https://image.tmdb.org/t/p/w185/cKngC3leAnZRXTzg0N8N2DYn4HY.jpg"
+            },
+            {
+                "name": "Satvika Veeravalli",
+                "image": "https://image.tmdb.org/t/p/w185/eZGEJlJlmhTxydBdXeesvKlfve0.jpg"
+            },
+            {
+                "name": "Shruti Haasan",
+                "image": "https://image.tmdb.org/t/p/w185/1zYJuSccSA45VVBdgozpRcL99Rd.jpg"
+            },
+            {
+                "name": "Ruhani Sharma",
+                "image": "https://image.tmdb.org/t/p/w185/qHqcCQuchi6GmeNYubE9VhDRptz.jpg"
+            },
+            {
+                "name": "Swasika",
+                "image": "https://image.tmdb.org/t/p/w185/8yK9hU5mHsDZykKwwefuo1ZvgWd.jpg"
+            }
+        ],
+        "details": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/e41fa1f019bb1cc2a5e39d1d4a1f56a3-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/11/20/e41fa1f019bb1cc2a5e39d1d4a1f56a3-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/a26a6d9207740bb81f609742a7b28d4e-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/e119080e152824f43e13a3307e502b82-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/7925a4f2ec9d193f3eae4361776c2eb3-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/4052c1a591290d6c6df25e2ada6a6a0f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/4061dbbf06895f345c747451759f055a-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/06ee5dce7d68f86b3c564e474a57b29b-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/3a42252cb1397cf707bb80779de1cde5-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/f3d36545a854a13f602068db721412c2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
