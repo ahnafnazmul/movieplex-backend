@@ -78368,5 +78368,275 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_258280",
+        "type": "series",
+        "title": "Dashing Youth",
+        "release_year": 2024,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=VLPDeEbV-Os",
+        "poster": "https://image.tmdb.org/t/p/w500/mmhD5uhHEr2Wih77nQ6D0BUwRTG.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/nFe1KQhAlPKK0jiOCQuJlAK5DSV.jpg",
+        "rating": 7.7,
+        "release_date": "2024-07-19",
+        "runtime": "46 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Sci-Fi & Fantasy"
+        ],
+        "cast": [
+            {
+                "name": "Hou Minghao",
+                "image": "https://image.tmdb.org/t/p/w185/rzrnPsaQOtlXMX1XSupZDGa5vKr.jpg"
+            },
+            {
+                "name": "He Yu",
+                "image": "https://image.tmdb.org/t/p/w185/xgXKg2EgqrCGKghJ1QEkJ1dCSEf.jpg"
+            },
+            {
+                "name": "Hu Lianxin",
+                "image": "https://image.tmdb.org/t/p/w185/qEmDLoXEnZ45wEwUVFEyU1P8Ra7.jpg"
+            },
+            {
+                "name": "Xia Zhiguang",
+                "image": "https://image.tmdb.org/t/p/w185/o5STCHdr6TbG3hoPaVi12ez2LPo.jpg"
+            },
+            {
+                "name": "Jiang Zhenyu",
+                "image": "https://image.tmdb.org/t/p/w185/sTIu0Fpi0Cd4huYDQnepm3XGr2V.jpg"
+            }
+        ],
+        "details": "Baili Dongjun, the young master of the Marquis of Zhenxi's mansion, has little interest in practicing martial arts but throws himself into brewing liquor, only because he promised to be the Liquor Deity while his childhood friend Ye Yun becomes the Sword Deity. As fate would have it, he becomes a disciple of the top martial arts master Li Changsheng to start learning martial arts. Later, he meets his confidante Yueyao, reunites with Ye Yun, who has changed his name to Ye Dingzhi, and travels with Sikong Changfeng, a wandering adventurer. Together, these youths embark on their own adventures in the martial world.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2024/07/23/c525900d014b40972680df2793bf021c-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2024/07/23/c525900d014b40972680df2793bf021c-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1385536",
+        "type": "movie",
+        "title": "Sore: A Wife from the Future",
+        "release_year": 2025,
+        "original_language": "id",
+        "video_trailer": "https://www.youtube.com/watch?v=rFwpchfmup0",
+        "poster": "https://image.tmdb.org/t/p/w500/rpqkqiqv1nl9MbdnOLKLbqqkJSj.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qSn03vfLRhsaje74b6B2d3vZEcU.jpg",
+        "rating": 7.5,
+        "release_date": "2025-07-10",
+        "runtime": "119 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Fantasy",
+            "Romance",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Sheila Dara Aisha",
+                "image": "https://image.tmdb.org/t/p/w185/bnCnmSsqW6nKz4LhoEKknQMJ52H.jpg"
+            },
+            {
+                "name": "Dion Wiyoko",
+                "image": "https://image.tmdb.org/t/p/w185/xWz4rgxMGkuJAG9d2q0rp2XSQfD.jpg"
+            },
+            {
+                "name": "Goran Bogdan",
+                "image": "https://image.tmdb.org/t/p/w185/wXgePhVmM9xjuxepIGkpvz4mouT.jpg"
+            },
+            {
+                "name": "Lara Nekić",
+                "image": "https://image.tmdb.org/t/p/w185/m2sL751z2MqOXjIADnAiFDSnf6w.jpg"
+            },
+            {
+                "name": "Livio Badurina",
+                "image": "https://image.tmdb.org/t/p/w185/wTdMXndEgpMkz3uckcvmem9Djmk.jpg"
+            }
+        ],
+        "details": "A young man living alone in Croatia encounters a woman who claims to be his wife from the future, sent on a mission to help him correct his bad habits and improve his lifestyle.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/09/11/77d01df1cd073db101f56added195a12-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2025/09/11/77d01df1cd073db101f56added195a12-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_99732",
+        "type": "movie",
+        "title": "The Last Flight",
+        "release_year": 1931,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=UNWA_pmEEaU",
+        "poster": "https://image.tmdb.org/t/p/w500/cUxjKqeZCEBJd0vE3CBf8bXUG15.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/yFOm7O3decb8kp8hexPQP1fKLNv.jpg",
+        "rating": 6.5,
+        "release_date": "1931-08-29",
+        "runtime": "76 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Richard Barthelmess",
+                "image": "https://image.tmdb.org/t/p/w185/p7nmZeuQjHOsNFgqgEXBdh78OSC.jpg"
+            },
+            {
+                "name": "David Manners",
+                "image": "https://image.tmdb.org/t/p/w185/m92wdRAIVnAwmmw17Tmc3RNNZSy.jpg"
+            },
+            {
+                "name": "Johnny Mack Brown",
+                "image": "https://image.tmdb.org/t/p/w185/ybBL0QUDeYqwuDOenOl8N1ACaal.jpg"
+            },
+            {
+                "name": "Helen Chandler",
+                "image": "https://image.tmdb.org/t/p/w185/fJ5t9zizR6M5Tw3CnUFp7mhE6Dq.jpg"
+            },
+            {
+                "name": "Elliott Nugent",
+                "image": "https://image.tmdb.org/t/p/w185/vjzsyNH9E3CgsDN0TuOZVaFAa5n.jpg"
+            }
+        ],
+        "details": "WWI pilots Cary, Shep, Bill, and Francis, traumatized by the devastation of the war, head to Paris instead of home, where they meet the eccentric and wealthy Nikki, who is drawn to Cary. The five friends, tagged by boorish reporter Frink, drink their way from Paris to Lisbon.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/02/28/2e7a3471aebad5c371e94732421a79cc-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/02/28/2e7a3471aebad5c371e94732421a79cc-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_286988",
+        "type": "series",
+        "title": "Blossom Through the Cloud",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=s4ADeGW8XmI",
+        "poster": "https://image.tmdb.org/t/p/w500/xX825RTjwGqkCiPiUCnJvT4mgxq.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/aYtWVJ5mUkPRFghrCHbc3I2v4WE.jpg",
+        "rating": 5.8,
+        "release_date": "2026-08-31",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Comedy"
+        ],
+        "cast": [
+            {
+                "name": "Miles Wei",
+                "image": "https://image.tmdb.org/t/p/w185/vR3Jr5DQULKi0ndD6mG1uo7lTnz.jpg"
+            },
+            {
+                "name": "Liu Xiening",
+                "image": "https://image.tmdb.org/t/p/w185/bEEp7J6WKCodekEag7BMAVRoGLf.jpg"
+            },
+            {
+                "name": "Fei Qiming",
+                "image": "https://image.tmdb.org/t/p/w185/iOK3rNtt0bUrDOw5bYoohE3rfiA.jpg"
+            },
+            {
+                "name": "Zhao Qing",
+                "image": "https://image.tmdb.org/t/p/w185/ribX33OKeV7LLGo4N4aLW5a14Wc.jpg"
+            },
+            {
+                "name": "Jin Zehao",
+                "image": "https://image.tmdb.org/t/p/w185/269gVpUz2iiEtLKpJKziwhShQM8.jpg"
+            }
+        ],
+        "details": "Once a flight attendant, Ruan Sixian pursues her piloting dream through flight school, later clashing and reconciling with aviation executive Fu Mingyu in a high-stakes race for industry innovation and mutual professional redemption.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/671d87a034a17a05e3f32739ee0c6c8f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/1453ee56f54d5bcd8f35dea4c964f47c-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/7520d01c2bb61049cb3f97483b4d5a06-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/bb5350a0694eaaa0fb9b01c3e49470d4-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/aa6cb1578ed59d1e44a13e63ce8a5c75-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/6ee7350c31af68eb8664ae95da22dbee-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/185da0eaa828fffd2817f713cb322654-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/548f8a98df07377470f895c4736e68e2-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/18/ca6be16d7c7fdf9f9e94b38c8fb0f23d-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
