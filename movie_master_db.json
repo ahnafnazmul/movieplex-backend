@@ -60784,6 +60784,18 @@
                 "player_url": "https://embedorigin.cc/e/xlwdzqpr0nok",
                 "source_site": "rtally",
                 "source_domain": "embedorigin.cc"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/21/700bbef943a615b0220447791717ab05-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/10/21/700bbef943a615b0220447791717ab05-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "rtally"
@@ -73038,6 +73050,18 @@
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/04/249fb2f0ba9318ce038e7b9be39888ce-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/fc00fec3a5fc5668a9b90bf77d9d96df-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/17/fc00fec3a5fc5668a9b90bf77d9d96df-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
             }
         ],
         "_source_site": "themoviebox"
@@ -78860,6 +78884,118 @@
             {
                 "server_name": "MovieBox Premium",
                 "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/06/0c89df32c9028eaab544f5aaeb0847f9-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_108545",
+        "type": "series",
+        "title": "3 Body Problem",
+        "release_year": 2024,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=SdvzhCL7vIA",
+        "poster": "https://image.tmdb.org/t/p/w500/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
+        "rating": 7.5,
+        "release_date": "2024-03-21",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Sci-Fi & Fantasy",
+            "Mystery",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Jovan Adepo",
+                "image": "https://image.tmdb.org/t/p/w185/aJcuEbYru85meNGzM0oSeW3nsd6.jpg"
+            },
+            {
+                "name": "Rosalind Chao",
+                "image": "https://image.tmdb.org/t/p/w185/ejUMD59T6txpKmNqIBroXBjyDHx.jpg"
+            },
+            {
+                "name": "Liam Cunningham",
+                "image": "https://image.tmdb.org/t/p/w185/y27shwpEYGq4vhdEajcmqucuq9x.jpg"
+            },
+            {
+                "name": "Eiza González",
+                "image": "https://image.tmdb.org/t/p/w185/v8CnaoJqdPwkQhJeGwgJDnESOd6.jpg"
+            },
+            {
+                "name": "Jess Hong",
+                "image": "https://image.tmdb.org/t/p/w185/Jh43zseZl6S0k7NYk8HqR4TZ6n.jpg"
+            }
+        ],
+        "details": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2024/03/05/b34e9aed08863f3d5cf37ae114915073-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2024/03/05/b34e9aed08863f3d5cf37ae114915073-sd.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_279388",
+        "type": "series",
+        "title": "Pursuit of Jade",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "https://www.youtube.com/watch?v=_ftwQZjmgqU",
+        "poster": "https://image.tmdb.org/t/p/w500/g2CSCJuWm7IcpuRjxySQvZcJYnp.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/yiUZ8Ck86FF3obLztVvSQqeBi0Y.jpg",
+        "rating": 8.1,
+        "release_date": "2026-03-06",
+        "runtime": "45 min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama",
+            "Action & Adventure",
+            "War & Politics"
+        ],
+        "cast": [
+            {
+                "name": "Tian Xiwei",
+                "image": "https://image.tmdb.org/t/p/w185/8k0wgguw0sYfZjG6hw7ntQnYrOn.jpg"
+            },
+            {
+                "name": "Zhang Linghe",
+                "image": "https://image.tmdb.org/t/p/w185/aLJgImwImy1lfOCZTOBkh4T0xt5.jpg"
+            },
+            {
+                "name": "Kong Xue'er",
+                "image": "https://image.tmdb.org/t/p/w185/hNwUFUMgs5nGmmagCCqXA4TZGJB.jpg"
+            },
+            {
+                "name": "Deng Kai",
+                "image": "https://image.tmdb.org/t/p/w185/r1ESFkBjkn5t2feJCZAHFRjTbjY.jpg"
+            }
+        ],
+        "details": "This drama follows Fan Changyu, a butcher’s daughter, and Xie Zheng, a fallen noble seeking revenge. Their fake marriage turns into true love, but war tears them apart. Determined, Fan Changyu wields her butcher’s knife on the battlefield, searching for justice and her husband. Meanwhile, Xie Zheng reclaims his title, fighting to protect his country and love. Reunited in battle, they stand together, defying fate, uncovering the truth, and returning home without forgetting their vows.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/29/a95af74d61033e113b633013a396c039-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/06/29/a95af74d61033e113b633013a396c039-ld.mp4",
                 "source_site": "themoviebox",
                 "source_domain": "macdn.aoneroom.com"
             }
