@@ -79001,5 +79001,274 @@
             }
         ],
         "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_68507",
+        "type": "movie",
+        "title": "Jan Dara",
+        "release_year": 2001,
+        "original_language": "th",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/vE9h8C2FiOLXwli7NsTcn2MyWm6.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/vvEt03Fzgc4NujpknFfR1LrXgno.jpg",
+        "rating": 6.0,
+        "release_date": "2001-09-28",
+        "runtime": "113 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Suwinit Panjamawat",
+                "image": "https://image.tmdb.org/t/p/w185/118GHdARz8B39vU6VEk79LlgIz0.jpg"
+            },
+            {
+                "name": "Santisuk Promsiri",
+                "image": "https://image.tmdb.org/t/p/w185/grGMsczoVmp1hlZMKT1V7j1gP0I.jpg"
+            },
+            {
+                "name": "Christy Chung Lai-Tai",
+                "image": "https://image.tmdb.org/t/p/w185/rQQNS5IrnDytJinm8RqJ4lJBjd7.jpg"
+            },
+            {
+                "name": "Egkarat Sarasook",
+                "image": "https://image.tmdb.org/t/p/w185/lsw91tdioBqNKTzZAyxt2zoJeJY.jpg"
+            },
+            {
+                "name": "Wipawee Charoenpura",
+                "image": "https://image.tmdb.org/t/p/w185/rnIYfEJNyLVxu4BGYuBZvPzvtpR.jpg"
+            }
+        ],
+        "details": "Jan is a boy growing up in 1930s Siam in a wealthy, dysfunctional family where sex has a huge impact on everyone's lives. Jan is viewed by his father as cursed, since his mother died giving birth to him.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/31/edb29524290bc465e69eb1da68237b05-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/31/edb29524290bc465e69eb1da68237b05-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=Ld2JI2L69cE_CMS_360p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://www.youtube.com/watch?v=Ld2JI2L69cE_CMS_480p.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "www.youtube.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_1713050",
+        "type": "movie",
+        "title": "Alias Rukmini",
+        "release_year": 2026,
+        "original_language": "te",
+        "video_trailer": "https://www.youtube.com/watch?v=Kx_3tXFLziI",
+        "poster": "https://image.tmdb.org/t/p/w500/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zM8b3Zq2dAswk4kpGYvG9Y2A0Bb.jpg",
+        "rating": 8.0,
+        "release_date": "2026-12-03",
+        "runtime": "140 min",
+        "categories": [
+            "Movies",
+            "English",
+            "Romance",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Nithiin",
+                "image": "https://image.tmdb.org/t/p/w185/dc3SkHyhZbWluuOlwmWICzR1QmA.jpg"
+            },
+            {
+                "name": "Aafiya Sayed",
+                "image": "https://image.tmdb.org/t/p/w185/4XIaeQSDEEhd5lsUPrIob7ZUDnX.jpg"
+            },
+            {
+                "name": "Sai Kumar",
+                "image": "https://image.tmdb.org/t/p/w185/Xq5VNf8rPgQF0tuQLjl5YwHPoc.jpg"
+            },
+            {
+                "name": "Harsha Vardhan",
+                "image": "https://image.tmdb.org/t/p/w185/A6mdUVQBu565oz20DzlxjGUWIZr.jpg"
+            },
+            {
+                "name": "Raichal Rabecca Philip",
+                "image": "https://image.tmdb.org/t/p/w185/gLnsgnEMLcTwk4JJoVg9a2fDhd5.jpg"
+            }
+        ],
+        "details": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/02/05fbaecc17fab17e1c10a781b69bfc00-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/02/05fbaecc17fab17e1c10a781b69bfc00-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_333482",
+        "type": "series",
+        "title": "Love Warriors",
+        "release_year": 2026,
+        "original_language": "zh",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/5x9XjwXRQsbW1LlSER3mcjlNrQv.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mQLa4DritpES54toLjxgsV3F6Nm.jpg",
+        "rating": 0.0,
+        "release_date": "2026-12-25",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Orion Dai",
+                "image": "https://image.tmdb.org/t/p/w185/eJe3HYCkpzeZCact2XF7Y5y1s45.jpg"
+            },
+            {
+                "name": "Angelo Yu",
+                "image": "https://image.tmdb.org/t/p/w185/7AJdyn3JEIYpzYVd0vGLYXCg4A2.jpg"
+            },
+            {
+                "name": "Ethan Zhang",
+                "image": "https://image.tmdb.org/t/p/w185/stFxBIu1WlNw1KjWiL7FXLTbCZp.jpg"
+            },
+            {
+                "name": "Jackson Zhang",
+                "image": "https://image.tmdb.org/t/p/w185/g0wZxhiThL4Woa2ie3DJ87gnFXS.jpg"
+            }
+        ],
+        "details": "",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/b107671d509900bfe8d0ab9efe953314-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/26/b107671d509900bfe8d0ab9efe953314-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "tv_290825",
+        "type": "series",
+        "title": "The Wanted Man",
+        "release_year": 2027,
+        "original_language": "en",
+        "video_trailer": "https://www.youtube.com/watch?v=70C764ig6I8",
+        "poster": "https://image.tmdb.org/t/p/w500/ag6ubP0UPEFMGsPdRasu4r1O0dT.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/k5BvMQBxjpm2QwU9Ddaj9kExna4.jpg",
+        "rating": 0.0,
+        "release_date": "2027-01-06",
+        "runtime": "N/A min",
+        "categories": [
+            "Web Series",
+            "English",
+            "Crime",
+            "Drama"
+        ],
+        "cast": [
+            {
+                "name": "Hugh Laurie",
+                "image": "https://image.tmdb.org/t/p/w185/akArncggHnusP5jxzMBKmJDRrMo.jpg"
+            },
+            {
+                "name": "Thandiwe Newton",
+                "image": "https://image.tmdb.org/t/p/w185/hZQLvxj7nV7pBrRyWTvWVz1CDi8.jpg"
+            },
+            {
+                "name": "Fionn Whitehead",
+                "image": "https://image.tmdb.org/t/p/w185/2JjRhwG6BEWeF4n9TlvDEDzlP5P.jpg"
+            },
+            {
+                "name": "Gina McKee",
+                "image": "https://image.tmdb.org/t/p/w185/rHL7GGeFZ2x9PbFL2P3hVkLfvAS.jpg"
+            },
+            {
+                "name": "Hazel Doupe",
+                "image": "https://image.tmdb.org/t/p/w185/72eUrm3lWQNO5p0tyimIkgHPDjs.jpg"
+            }
+        ],
+        "details": "For 20 years, Felix Carmichael has been the untouchable leader of Britain's most feared criminal empire. But when a betrayal within his ranks leads to incarceration, Felix will risk everything to exact revenge and reclaim his throne.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/25/fbf1fb3d8b20cee22cff8d8795f404d4-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/25/fbf1fb3d8b20cee22cff8d8795f404d4-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
+    },
+    {
+        "id": "movie_760382",
+        "type": "movie",
+        "title": "Umama",
+        "release_year": 2020,
+        "original_language": "en",
+        "video_trailer": "",
+        "poster": "https://image.tmdb.org/t/p/w500/zfw1fCBsOL9au4Y0PzJeSmc3WDC.jpg",
+        "backdrop": "",
+        "rating": 0.0,
+        "release_date": "2020-11-02",
+        "runtime": "20 min",
+        "categories": [
+            "Movies",
+            "English"
+        ],
+        "cast": [],
+        "details": "The morning after having made a promise to celebrate her son’s academic achievement, Domestic worker Sibongile wakes to find he is missing. Despite her worries about her missing son, Sibongile must care for the children of her employer in order to get home and keep her promise.",
+        "players": [
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/31/79b788ef053faa84b98947efcb77e42f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            },
+            {
+                "server_name": "MovieBox Premium",
+                "player_url": "https://macdn.aoneroom.com/media/vone/2026/12/31/79b788ef053faa84b98947efcb77e42f-ld.mp4",
+                "source_site": "themoviebox",
+                "source_domain": "macdn.aoneroom.com"
+            }
+        ],
+        "_source_site": "themoviebox"
     }
 ]
